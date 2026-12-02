@@ -1,4 +1,5 @@
 let currentChapter = null;
+let currentLevel = 1; // پیش‌فرض
 let history = [];
 
 function renderChapters() {
@@ -20,22 +21,39 @@ function openChapter(id) {
     <div class="content-box">
       <h2>${currentChapter.title}</h2>
       ${currentChapter.content}
-      <button class="quiz-btn" onclick="startQuiz()">📝 شروع آزمون این فصل</button>
+      <div class="quiz-buttons">
+        <button class="quiz-btn level1" onclick="startQuiz(1)">📝 شروع آزمون این فصل - سطح یک</button>
+        <button class="quiz-btn level2" onclick="startQuiz(2)">📝 شروع آزمون این فصل - سطح دوم</button>
+      </div>
     </div>`;
   showPage('study');
   history.push('home');
 }
 
-function startQuiz() {
+function startQuiz(level) {
+  currentLevel = level;
   renderQuiz();
   showPage('quiz');
   history.push('study');
 }
 
 function renderQuiz() {
-  const qs = currentChapter.questions;
-  let html = `<h2 style="color:#1a4b8c;margin-bottom:15px;">آزمون: ${currentChapter.title}</h2>`;
+  // انتخاب مجموعه سوالات بر اساس سطح
+  const qs = currentLevel === 1 ? currentChapter.questions_level1 : currentChapter.questions_level2;
+  
+  if (!qs || qs.length === 0) {
+    document.getElementById('quizContent').innerHTML = `
+      <div class="result-box">
+        <h2>به زودی...</h2>
+        <p>سوالات سطح ${currentLevel} برای این فصل هنوز اضافه نشده است.</p>
+        <button class="retry-btn" onclick="goBack()">↩ بازگشت به فصل</button>
+      </div>`;
+    return;
+  }
+
+  let html = `<h2 style="color:#1a4b8c;margin-bottom:15px;">آزمون سطح ${currentLevel}: ${currentChapter.title}</h2>`;
   html += `<p style="margin-bottom:15px;color:#666">${qs.length} سوال - گزینه صحیح را انتخاب کنید</p>`;
+  
   qs.forEach((q, qi) => {
     html += `<div class="question" id="q${qi}"><div class="q-text">${qi+1}. ${q.q}</div>`;
     q.options.forEach((opt, oi) => {
@@ -49,7 +67,8 @@ function renderQuiz() {
 }
 
 function answer(qi, oi) {
-  const q = currentChapter.questions[qi];
+  const qs = currentLevel === 1 ? currentChapter.questions_level1 : currentChapter.questions_level2;
+  const q = qs[qi];
   const qBox = document.getElementById('q' + qi);
   if (qBox.dataset.done) return;
   qBox.dataset.done = '1';
@@ -76,11 +95,11 @@ function showResult() {
   let msg = pct === 100 ? '🏆 عالی! کامل بلدی!' : pct >= 70 ? '👍 خوب بود، ادامه بده!' : '📚 نیاز به مرور بیشتر داری.';
   document.getElementById('resultArea').innerHTML = `
     <div class="result-box">
-      <h2>نتیجه آزمون</h2>
+      <h2>نتیجه آزمون (سطح ${currentLevel})</h2>
       <p>پاسخ صحیح: <b>${correct}</b> از <b>${total}</b></p>
       <div class="score">${pct}%</div>
       <p style="margin-top:10px">${msg}</p>
-      <button class="retry-btn" onclick="startQuiz()">🔄 آزمون مجدد</button>
+      <button class="retry-btn" onclick="startQuiz(${currentLevel})">🔄 آزمون مجدد</button>
     </div>`;
   document.getElementById('resultArea').scrollIntoView({behavior:'smooth'});
 }
@@ -90,11 +109,18 @@ function showPage(id) {
   document.getElementById(id).classList.add('active');
   window.scrollTo(0, 0);
 }
-function goHome() { showPage('home'); history = []; }
+
+function goHome() { 
+  showPage('home'); 
+  history = []; 
+}
+
 function goBack() {
   history.pop();
   const prev = history[history.length - 1] || 'home';
-  if (prev === 'study') showPage('study'); else showPage('home');
+  if (prev === 'study') showPage('study'); 
+  else if (prev === 'quiz') showPage('quiz');
+  else showPage('home');
 }
 
 renderChapters();
