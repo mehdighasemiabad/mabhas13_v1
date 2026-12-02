@@ -59,7 +59,7 @@ body {
 .content-box ul { padding-right: 22px; margin-bottom: 12px; }
 .content-box li { margin-bottom: 6px; }
 
-/* استایل دکمه‌های آزمون */
+/* دکمه‌های آزمون (سطح ۱ و ۲) */
 .quiz-buttons {
   display: flex;
   flex-direction: column;
@@ -80,10 +80,10 @@ body {
   transition: transform 0.2s, background 0.2s;
 }
 .quiz-btn.level1 {
-  background: #0e7a4b; /* رنگ سبز تیره */
+  background: #0e7a4b; /* سبز */
 }
 .quiz-btn.level2 {
-  background: #c0392b; /* رنگ قرمز آجری */
+  background: #c0392b; /* قرمز */
 }
 .quiz-btn:hover {
   transform: scale(1.02);
