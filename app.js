@@ -38,7 +38,7 @@ function startQuiz(level) {
 }
 
 function renderQuiz() {
-  // بررسی اینکه آرایه سوالات وجود دارد یا نه
+  // بررسی ایمن اینکه آرایه سوالات وجود دارد یا نه
   let qs = [];
   if (currentLevel === 1) {
     qs = currentChapter.questions_level1 || [];
