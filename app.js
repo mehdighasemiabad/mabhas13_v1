@@ -38,9 +38,15 @@ function startQuiz(level) {
 }
 
 function renderQuiz() {
-  const qs = currentLevel === 1 ? currentChapter.questions_level1 : currentChapter.questions_level2;
+  // بررسی اینکه آرایه سوالات وجود دارد یا نه
+  let qs = [];
+  if (currentLevel === 1) {
+    qs = currentChapter.questions_level1 || [];
+  } else {
+    qs = currentChapter.questions_level2 || [];
+  }
   
-  if (!qs || qs.length === 0) {
+  if (qs.length === 0) {
     document.getElementById('quizContent').innerHTML = `
       <div class="result-box">
         <h2>به زودی...</h2>
@@ -66,7 +72,7 @@ function renderQuiz() {
 }
 
 function answer(qi, oi) {
-  const qs = currentLevel === 1 ? currentChapter.questions_level1 : currentChapter.questions_level2;
+  let qs = currentLevel === 1 ? currentChapter.questions_level1 : currentChapter.questions_level2;
   const q = qs[qi];
   const qBox = document.getElementById('q' + qi);
   if (qBox.dataset.done) return;
