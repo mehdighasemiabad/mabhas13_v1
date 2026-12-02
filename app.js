@@ -1,5 +1,5 @@
 let currentChapter = null;
-let currentLevel = 1; // پیش‌فرض
+let currentLevel = 1;
 let history = [];
 
 function renderChapters() {
@@ -38,7 +38,6 @@ function startQuiz(level) {
 }
 
 function renderQuiz() {
-  // انتخاب مجموعه سوالات بر اساس سطح
   const qs = currentLevel === 1 ? currentChapter.questions_level1 : currentChapter.questions_level2;
   
   if (!qs || qs.length === 0) {
