@@ -38,15 +38,9 @@ function startQuiz(level) {
 }
 
 function renderQuiz() {
-  // بررسی ایمن اینکه آرایه سوالات وجود دارد یا نه
-  let qs = [];
-  if (currentLevel === 1) {
-    qs = currentChapter.questions_level1 || [];
-  } else {
-    qs = currentChapter.questions_level2 || [];
-  }
+  const qs = currentLevel === 1 ? currentChapter.questions_level1 : currentChapter.questions_level2;
   
-  if (qs.length === 0) {
+  if (!qs || qs.length === 0) {
     document.getElementById('quizContent').innerHTML = `
       <div class="result-box">
         <h2>به زودی...</h2>
@@ -60,7 +54,15 @@ function renderQuiz() {
   html += `<p style="margin-bottom:15px;color:#666">${qs.length} سوال - گزینه صحیح را انتخاب کنید</p>`;
   
   qs.forEach((q, qi) => {
-    html += `<div class="question" id="q${qi}"><div class="q-text">${qi+1}. ${q.q}</div>`;
+    html += `<div class="question" id="q${qi}">`;
+    html += `<div class="q-text">${qi+1}. ${q.q}</div>`;
+    
+    // Add Hint Button if exists
+    if (q.hint) {
+      html += `<div class="hint-btn" onclick="toggleHint(${qi})">💡 مشاهده توضیحات (راهنما)</div>`;
+      html += `<div class="hint-box" id="hint${qi}" style="display:none;">${q.hint}</div>`;
+    }
+
     q.options.forEach((opt, oi) => {
       html += `<div class="option" data-q="${qi}" data-o="${oi}" onclick="answer(${qi},${oi})">${opt}</div>`;
     });
@@ -71,8 +73,17 @@ function renderQuiz() {
   window.quizState = { answered: 0, correct: 0, total: qs.length };
 }
 
+function toggleHint(qi) {
+  const hintBox = document.getElementById('hint' + qi);
+  if (hintBox.style.display === 'none') {
+    hintBox.style.display = 'block';
+  } else {
+    hintBox.style.display = 'none';
+  }
+}
+
 function answer(qi, oi) {
-  let qs = currentLevel === 1 ? currentChapter.questions_level1 : currentChapter.questions_level2;
+  const qs = currentLevel === 1 ? currentChapter.questions_level1 : currentChapter.questions_level2;
   const q = qs[qi];
   const qBox = document.getElementById('q' + qi);
   if (qBox.dataset.done) return;
