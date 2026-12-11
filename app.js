@@ -1,6 +1,6 @@
 let currentChapter = null;
 let currentLevel = 1;
-let history = [];
+let historyStack = []; // صفحه‌های قبلی
 
 function renderChapters() {
   const list = document.getElementById('chapterList');
@@ -26,15 +26,13 @@ function openChapter(id) {
         <button class="quiz-btn level2" onclick="startQuiz(2)">📝 شروع آزمون این فصل - سطح دوم</button>
       </div>
     </div>`;
-  showPage('study');
-  history.push('home');
+  showPage('study', true); // true = ثبت در تاریخچه
 }
 
 function startQuiz(level) {
   currentLevel = level;
   renderQuiz();
-  showPage('quiz');
-  history.push('study');
+  showPage('quiz', true);
 }
 
 function renderQuiz() {
@@ -57,7 +55,6 @@ function renderQuiz() {
     html += `<div class="question" id="q${qi}">`;
     html += `<div class="q-text">${qi+1}. ${q.q}</div>`;
     
-    // Add Hint Button if exists
     if (q.hint) {
       html += `<div class="hint-btn" onclick="toggleHint(${qi})">💡 مشاهده توضیحات (راهنما)</div>`;
       html += `<div class="hint-box" id="hint${qi}" style="display:none;">${q.hint}</div>`;
@@ -75,11 +72,7 @@ function renderQuiz() {
 
 function toggleHint(qi) {
   const hintBox = document.getElementById('hint' + qi);
-  if (hintBox.style.display === 'none') {
-    hintBox.style.display = 'block';
-  } else {
-    hintBox.style.display = 'none';
-  }
+  hintBox.style.display = hintBox.style.display === 'none' ? 'block' : 'none';
 }
 
 function answer(qi, oi) {
@@ -120,23 +113,37 @@ function showResult() {
   document.getElementById('resultArea').scrollIntoView({behavior:'smooth'});
 }
 
-function showPage(id) {
+// --- مدیریت صفحات و تاریخچه ---
+let currentPage = 'home';
+
+function showPage(id, pushToHistory = false) {
+  if (pushToHistory && currentPage !== id) {
+    historyStack.push(currentPage);
+  }
+  currentPage = id;
   document.querySelectorAll('.page').forEach(p => p.classList.remove('active'));
   document.getElementById(id).classList.add('active');
   window.scrollTo(0, 0);
 }
 
 function goHome() { 
-  showPage('home'); 
-  history = []; 
+  historyStack = [];
+  currentPage = 'home';
+  document.querySelectorAll('.page').forEach(p => p.classList.remove('active'));
+  document.getElementById('home').classList.add('active');
+  window.scrollTo(0, 0);
 }
 
 function goBack() {
-  history.pop();
-  const prev = history[history.length - 1] || 'home';
-  if (prev === 'study') showPage('study'); 
-  else if (prev === 'quiz') showPage('quiz');
-  else showPage('home');
+  if (historyStack.length > 0) {
+    const prev = historyStack.pop();
+    currentPage = prev;
+    document.querySelectorAll('.page').forEach(p => p.classList.remove('active'));
+    document.getElementById(prev).classList.add('active');
+    window.scrollTo(0, 0);
+  } else {
+    goHome();
+  }
 }
 
 renderChapters();
