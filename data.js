@@ -1321,8 +1321,675 @@ const chapters = [
   ]
   },
  /* ================= فصل ۵ (نسخه اصلاح‌شده با راهنما) ================= */
-{"id":5,"title":"فصل ۵: اثرهای عبور جریان برق از بدن انسان - صفحات ۱۸۷ تا ۲۰۵","summary":"شامل درسنامه کامل فصل پنجم (اثرهای عبور جریان برق از بدن انسان) از صفحه ۱۸۷ تا ۲۰۵ کتاب «راهنمای مبحث ۱۳ مقررات ملی ساختمان»، شامل پیش‌گفتار و مقدمه، کلیات و اصول اولیه (IEC 479)، ساختار امپدانس بدن (Z<sub>T</sub>) و اجزای آن (Z<sub>P1</sub>، Z<sub>i</sub>، Z<sub>P2</sub>)، امپدانس پوست (Z<sub>P</sub>) و امپدانس داخلی (Z<sub>i</sub>)، تحلیل مسیرهای جریان و امپدانس دست‌به‌دست (۱۰۰٪)، تحلیل آماری صدکی امپدانس (جدول ۵-۱)، اثر رطوبت، آستانه‌های درک (۰٫۵mA)، رهایی (۱۰mA) و فیبریلاسیون بطنی، نواحی خطر جریان متناوب (جدول ۵-۲) و جریان مستقیم (جدول ۵-۴)، ضریب جریان قلب (F<sub>L</sub>) و جدول ۵-۳، ضریب تعدیل (k)، اثرات فرکانس‌های بالا و ضریب فرکانس (F<sub>f</sub>)، همراه با ۷ شکل و ۱۰ جدول مطابق کتاب، و ۲۰ سؤال سطح یک (سخت) و ۴۰ سؤال سطح دو (خیلی سخت) با کلید و راهنمای ارجاع به صفحهٔ کتاب.","content":"<div class=\"ch5\" dir=\"rtl\">\n<style>\n.ch5{direction:rtl;text-align:right;font-family:'Vazirmatn',Tahoma,\"Segoe UI\",Arial,sans-serif;color:#1c2733;line-height:1.9;font-size:15px}\n.ch5 h2{font-size:20px;color:#0f4c81;border-bottom:2px solid #d8e0e8;padding-bottom:6px;margin:30px 0 12px}\n.ch5 h3{font-size:17px;color:#17405f;margin:22px 0 8px}\n.ch5 h4{font-size:15.5px;color:#23526f;margin:16px 0 6px}\n.ch5 p{margin:8px 0}\n.ch5 ul,.ch5 ol{margin:8px 0;padding-right:22px}\n.ch5 li{margin:4px 0}\n.ch5 .note{background:#f4f7fa;border-right:4px solid #0f4c81;padding:10px 14px;border-radius:6px;margin:12px 0}\n.ch5 .warn{background:#fff7e0;border-right:4px solid #c98a00;padding:10px 14px;border-radius:6px;margin:12px 0;color:#4d3a10}\n.ch5 table{border-collapse:collapse;width:100%;margin:12px 0;font-size:14.5px}\n.ch5 caption{caption-side:top;font-weight:bold;text-align:right;padding:6px 2px;color:#17405f}\n.ch5 th,.ch5 td{border:1px solid #d8e0e8;padding:7px 9px;text-align:center}\n.ch5 thead th{background:#e7eef5;color:#12334d}\n.ch5 tbody tr:nth-child(even){background:#fafcfe}\n.ch5 td.r,.ch5 th.r{text-align:right}\n.ch5 .formula{font-family:\"Times New Roman\",serif;font-size:20px;direction:ltr;text-align:center;margin:10px 0;letter-spacing:.5px}\n.ch5 figure{margin:18px auto;border:1px solid #d8e0e8;border-radius:10px;padding:12px;background:#fcfdfe;max-width:760px}\n.ch5 figure svg{display:block;margin:0 auto;max-width:100%;height:auto}\n.ch5 svg text{font-family:'Vazirmatn',Tahoma,sans-serif !important}\n.ch5 figcaption{text-align:center;font-size:13.5px;color:#5b6b7c;margin-top:8px}\n.ch5 .page-ref{color:#5b6b7c;font-size:13px}\n</style>\n<h2 id=\"s500\">۵۰۰ — پیش‌گفتار و مقدمه</h2>\n\n<h3>۵۰۰-۱ ملاحظات عمومی</h3>\n<ul>\n  <li>مهم‌ترین خطر برق، <strong>بروز برق‌زدگی در موجودات زنده در نتیجهٔ تماس با برق</strong> است.</li>\n  <li>در فصل ششم دربارهٔ روش‌های جلوگیری از برقراری تماس، یا قطع برق در صورت بروز تماس صحبت خواهد شد.</li>\n  <li>برای درک این روش‌ها لازم است قدری دربارهٔ نحوهٔ اثر برق بر انسان مطالعه شود تا علت انجام این یا آن کار برای احراز ایمنی معلوم گردد.</li>\n</ul>\n\n<h3>۵۰۰-۲ مقدمه</h3>\n<ul>\n  <li>پیش از ورود <strong>IEC</strong> (کمیسیون بین‌المللی الکتروتکنیک) به میدان تهیهٔ مقررات ایمنی در برابر برق‌زدگی، ملل مختلف مطالعات گسترده‌ای انجام داده بودند؛ ولی به علت وجود اختلاف در سلیقه‌ها و نگرش‌ها، این مطالعات هیچ‌گاه همفکری لازم بین ملل را ایجاد نکرد.</li>\n  <li>IEC با تهیهٔ استاندارد <strong>IEC 479</strong> به این اختلافات پایان داد. نخستین چاپ آن در سال <strong>۱۹۷۴</strong> منتشر شد.</li>\n  <li>این مدرک، راهنمای تهیهٔ مدارک ایمنی در برق است.</li>\n  <li>متن کامل اصل استاندارد (یا مشابه فارسی آن) توسط <strong>مؤسسهٔ استاندارد و تحقیقات صنعتی ایران (ISIRI)</strong> منتشر می‌شود.</li>\n  <li>استاندارد IEC 479 شامل چند قسمت است و تأثیر انواع جریان‌ها را روی بدن انسان بررسی می‌کند:\n    <ol>\n      <li>جریان متناوب؛</li>\n      <li>جریان مستقیم؛</li>\n      <li>جریان‌ها (جریانات) مخصوص.</li>\n    </ol>\n  </li>\n</ul>\n\n<!-- ===================== 501 ===================== -->\n<h2 id=\"s501\">۵۰۱ — کلیات</h2>\n\n<h3>۵۰۱-۱ اصول اولیه</h3>\n<ul>\n  <li>نتایج مطالعات برق‌زدگی بر آزمایش‌هایی استوار است که بر روی حیوانات انجام شده و در بعضی موارد نادر، بر انسان زنده به عمل آمده است.</li>\n  <li>این نتایج <strong>محافظه‌کارانه</strong> است و بدون توجه به سن افراد قابل استفاده است (کودکان هم مشمول آن‌اند).</li>\n  <li>آنچه سبب برق‌زدگی می‌شود، <strong>عبور جریان برق از بدن انسان</strong> است؛ اما در عمل <strong>ولتاژ</strong> را مقصر اصلی می‌دانند.</li>\n  <li>سخن گفتن دربارهٔ جریان، مستقل از ولتاژ، بی‌معناست؛ رابطهٔ این دو ناگسستنی و بسیار ساده است:</li>\n</ul>\n<div class=\"formula\">U = I Z</div>\n<p>در این رابطه <strong>Z</strong> نمایندهٔ امپدانس بدن انسان است. این کمیت از یک طرف عددی آماری است و از طرف دیگر مقدار ثابتی ندارد؛ موضوعی است جداگانه و اولین مورد بحث در ادامه است.</p>\n\n<h4>عوامل مؤثر بر خطر برق‌زدگی</h4>\n<p>خطرات برق‌زدگی بستگی دارد به:</p>\n<ol>\n  <li><strong>مسیر جریان از بدن</strong>؛</li>\n  <li><strong>شدت جریان</strong>؛</li>\n  <li><strong>طول زمان برقراری</strong> آن.</li>\n</ol>\n<p>در این فصل، منحنی‌های جریان / زمان از نظر جداسازی مناطق خطرناک و بی‌خطر مورد بحث قرار می‌گیرند؛ اما باید توجه شود که این منحنی‌ها برای پیشگیری از برق‌زدگی قابل استفادهٔ عملی نیستند.</p>\n\n<h4>ملاک تأمین ایمنی</h4>\n<ul>\n  <li>تعیین مقداری برای <strong>ولتاژ تماس U<sub>T</sub></strong> (که از حاصل‌ضرب امپدانس <strong>Z<sub>T</sub></strong> بدن در شدت جریان <strong>I<sub>B</sub></strong> به دست می‌آید) در برابر زمان برقراری <strong>t</strong>.</li>\n  <li>باید در نظر گرفت که رابطهٔ ولتاژ با شدت جریان خطی نیست، زیرا امپدانس بدن بستگی به ولتاژ تماس دارد.</li>\n  <li>توضیح دربارهٔ ولتاژ تماس U<sub>T</sub> و مفاهیم دیگر در زمینهٔ فصل ششم آمده است.</li>\n</ul>\n\n<!-- ===================== 51 ===================== -->\n<h2 id=\"s51\">۵۱ — امپدانس بدن انسان</h2>\n\n<h3>۵۱۰ — مشخصه‌های مقاومت بدن انسان و ساختار آن</h3>\n<p>امپدانس کل بدن انسان <strong>Z<sub>T</sub></strong> از سه قسمت تشکیل شده است:</p>\n<ul>\n  <li><strong>Z<sub>p1</sub></strong>: امپدانس پوست در قسمت ورودی جریان؛</li>\n  <li><strong>Z<sub>i</sub></strong>: امپدانس داخلی بدن؛</li>\n  <li><strong>Z<sub>p2</sub></strong>: امپدانس پوست در قسمت خروجی جریان.</li>\n</ul>\n<p>امپدانس‌های ورودی و خروجی (پوست) مشابه هم هستند. بنابراین:</p>\n<div class=\"formula\">Z<sub>T</sub> = Z<sub>p1</sub> + Z<sub>i</sub> + Z<sub>p2</sub></div>\n\n<figure>\n<svg viewBox=\"0 0 600 400\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" aria-label=\"شکل ۵۱۰-۱ اجزای سازنده امپدانس بدن\">\n  <style>\n    .ln{stroke:#1c2733;stroke-width:2;fill:none}\n    .dash{stroke:#1c2733;stroke-width:2;fill:none;stroke-dasharray:6 5}\n    .lb{font:14px Tahoma,sans-serif;fill:#1c2733}\n    .lbb{font:15px Tahoma,sans-serif;fill:#0f4c81;font-weight:bold}\n    .sm{font:12px Tahoma,sans-serif;fill:#5b6b7c}\n  </style>\n  <!-- terminals and main wire -->\n  <line class=\"ln\" x1=\"220\" y1=\"20\" x2=\"220\" y2=\"45\"/>\n  <line class=\"ln\" x1=\"220\" y1=\"355\" x2=\"220\" y2=\"380\"/>\n  <text class=\"sm\" x=\"232\" y=\"34\">ورودی جریان</text>\n  <text class=\"sm\" x=\"232\" y=\"374\">خروجی جریان</text>\n\n  <!-- Zp1 block: parallel R and C, y 45..120 -->\n  <line class=\"ln\" x1=\"220\" y1=\"45\" x2=\"220\" y2=\"50\"/>\n  <line class=\"ln\" x1=\"220\" y1=\"50\" x2=\"150\" y2=\"50\"/>\n  <line class=\"ln\" x1=\"220\" y1=\"50\" x2=\"290\" y2=\"50\"/>\n  <!-- left branch resistor -->\n  <line class=\"ln\" x1=\"150\" y1=\"50\" x2=\"150\" y2=\"68\"/>\n  <rect x=\"140\" y=\"68\" width=\"20\" height=\"34\" fill=\"#fff\" stroke=\"#1c2733\" stroke-width=\"2\"/>\n  <line class=\"ln\" x1=\"150\" y1=\"102\" x2=\"150\" y2=\"120\"/>\n  <!-- right branch capacitor -->\n  <line class=\"ln\" x1=\"290\" y1=\"50\" x2=\"290\" y2=\"78\"/>\n  <line class=\"ln\" x1=\"274\" y1=\"78\" x2=\"306\" y2=\"78\"/>\n  <line class=\"ln\" x1=\"274\" y1=\"88\" x2=\"306\" y2=\"88\"/>\n  <line class=\"ln\" x1=\"290\" y1=\"88\" x2=\"290\" y2=\"120\"/>\n  <!-- join -->\n  <line class=\"ln\" x1=\"150\" y1=\"120\" x2=\"290\" y2=\"120\"/>\n  <line class=\"ln\" x1=\"220\" y1=\"120\" x2=\"220\" y2=\"130\"/>\n  <!-- brace Zp1 -->\n  <path class=\"ln\" d=\"M335 55 h10 v60 h-10\"/>\n  <text class=\"lbb\" x=\"352\" y=\"92\">Zp1</text>\n\n  <!-- Zi block: dashed box with R and C, y 130..220 -->\n  <rect class=\"dash\" x=\"130\" y=\"130\" width=\"180\" height=\"90\" rx=\"4\"/>\n  <!-- internal R and C parallel -->\n  <line class=\"ln\" x1=\"220\" y1=\"130\" x2=\"220\" y2=\"140\"/>\n  <line class=\"ln\" x1=\"220\" y1=\"140\" x2=\"175\" y2=\"140\"/>\n  <line class=\"ln\" x1=\"220\" y1=\"140\" x2=\"265\" y2=\"140\"/>\n  <line class=\"ln\" x1=\"175\" y1=\"140\" x2=\"175\" y2=\"158\"/>\n  <rect x=\"166\" y=\"158\" width=\"18\" height=\"30\" fill=\"#fff\" stroke=\"#1c2733\" stroke-width=\"2\"/>\n  <line class=\"ln\" x1=\"175\" y1=\"188\" x2=\"175\" y2=\"210\"/>\n  <line class=\"ln\" x1=\"265\" y1=\"140\" x2=\"265\" y2=\"164\" stroke-dasharray=\"4 4\"/>\n  <line class=\"ln\" x1=\"251\" y1=\"164\" x2=\"279\" y2=\"164\" stroke-dasharray=\"4 4\"/>\n  <line class=\"ln\" x1=\"251\" y1=\"172\" x2=\"279\" y2=\"172\" stroke-dasharray=\"4 4\"/>\n  <line class=\"ln\" x1=\"265\" y1=\"172\" x2=\"265\" y2=\"210\" stroke-dasharray=\"4 4\"/>\n  <line class=\"ln\" x1=\"175\" y1=\"210\" x2=\"265\" y2=\"210\"/>\n  <line class=\"ln\" x1=\"220\" y1=\"210\" x2=\"220\" y2=\"220\"/>\n  <!-- brace Zi -->\n  <path class=\"ln\" d=\"M335 140 h10 v70 h-10\"/>\n  <text class=\"lbb\" x=\"352\" y=\"180\">Zi</text>\n  <text class=\"sm\" x=\"348\" y=\"198\" text-anchor=\"end\">(مدار واقعی: خط‌چین)</text>\n\n  <!-- Zp2 block: y 220..310 -->\n  <line class=\"ln\" x1=\"220\" y1=\"220\" x2=\"220\" y2=\"225\"/>\n  <line class=\"ln\" x1=\"220\" y1=\"225\" x2=\"150\" y2=\"225\"/>\n  <line class=\"ln\" x1=\"220\" y1=\"225\" x2=\"290\" y2=\"225\"/>\n  <line class=\"ln\" x1=\"150\" y1=\"225\" x2=\"150\" y2=\"243\"/>\n  <rect x=\"140\" y=\"243\" width=\"20\" height=\"34\" fill=\"#fff\" stroke=\"#1c2733\" stroke-width=\"2\"/>\n  <line class=\"ln\" x1=\"150\" y1=\"277\" x2=\"150\" y2=\"295\"/>\n  <line class=\"ln\" x1=\"290\" y1=\"225\" x2=\"290\" y2=\"253\"/>\n  <line class=\"ln\" x1=\"274\" y1=\"253\" x2=\"306\" y2=\"253\"/>\n  <line class=\"ln\" x1=\"274\" y1=\"263\" x2=\"306\" y2=\"263\"/>\n  <line class=\"ln\" x1=\"290\" y1=\"263\" x2=\"290\" y2=\"295\"/>\n  <line class=\"ln\" x1=\"150\" y1=\"295\" x2=\"290\" y2=\"295\"/>\n  <line class=\"ln\" x1=\"220\" y1=\"295\" x2=\"220\" y2=\"310\"/>\n  <line class=\"ln\" x1=\"220\" y1=\"310\" x2=\"220\" y2=\"355\"/>\n  <path class=\"ln\" d=\"M335 230 h10 v65 h-10\"/>\n  <text class=\"lbb\" x=\"352\" y=\"268\">Zp2</text>\n\n  <!-- total brace ZT -->\n  <path class=\"ln\" d=\"M420 55 h12 v240 h-12\"/>\n  <text class=\"lbb\" x=\"442\" y=\"180\" style=\"font-size:<h3>۵۲۰ — کلیات (ص ۱۹۴)</h3>\n<ul>\n  <li>در این بخش دربارهٔ آثار جریان برق متناوب با فرکانس <strong>۱۵ تا ۱۰۰ هرتز</strong> بحث می‌شود.</li>\n  <li>یادآوری می‌شود که اطلاعات اصلی مورد استفاده در این بخش بر اساس یافته‌ها در <strong>جریان متناوب صنعتی ۵۰ تا ۶۰ هرتز</strong> است؛ اما آثار آن‌ها در محدودهٔ فرکانس‌های گفته‌شده هم قابل استفاده فرض می‌شود، با این توضیح که مقادیر آستانه‌ای آثار برق در <strong>هر دو انتهای پهنهٔ فرکانس‌ها شدیدتر</strong> است.</li>\n  <li>شدت جریان‌های تعیین‌شده در اینجا بر حسب <strong>مقدار مؤثر</strong> است، مگر اینکه به نحوی دیگر مشخص شده باشد.</li>\n</ul>\n\n<h3>۵۲۱ — شدت جریان آستانهٔ درک (threshold of perception) (ص ۱۹۴)</h3>\n<p>حداقل شدت جریانی که نوعی احساس در بدن انسان ایجاد کند، به چند عامل بستگی دارد:</p>\n<ol>\n  <li>سطحی از بدن که با الکترود در تماس است؛</li>\n  <li>وضعیت محل تماس: خشک، تر، فشار، دما؛</li>\n  <li>مشخصه‌های فیزیولوژیک فردی.</li>\n</ol>\n\n<h4>خلاصهٔ آستانه‌های اثر جریان متناوب (صفحات ۱۹۵ تا ۱۹۸)</h4>\n<p>در ادامهٔ این بخش، کتاب سه آستانهٔ اصلی و منحنی‌های جریان / زمان را بررسی می‌کند:</p>\n<table>\n  <caption>آستانه‌های اصلی اثر جریان متناوب (بخش ۵۲، ص 195 تا ۱۹۸)</caption>\n  <thead><tr><th>آستانه</th><th class=\"r\">مفهوم و نکتهٔ اصلی</th></tr></thead>\n  <tbody>\n    <tr><td>آستانهٔ درک</td><td class=\"r\">حداقل جریانی که احساس ایجاد می‌کند؛ کمترین آستانه؛ به سطح و وضعیت تماس و فرد بستگی دارد.</td></tr>\n    <tr><td>آستانهٔ رهایی</td><td class=\"r\">حداکثر جریانی که شخص می‌تواند با آن تماس را قطع کند و خود را رها سازد؛ در جریان متناوب ۵۰/۶۰ هرتز در حدود چند میلی‌آمپر (حدود ۱۰ میلی‌آمپر) است.</td></tr>\n    <tr><td>آستانهٔ فیبریلاسیون بطنی</td><td class=\"r\">آستانهٔ خطرناک و کشنده؛ به مسیر جریان و مدت برقراری بستگی دارد؛ به صورت منحنی‌های جریان / زمان ارائه شده است.</td></tr>\n  </tbody>\n</table>\n<ul>\n  <li>خطر برق‌زدگی با <strong>شدت جریان</strong> و <strong>مدت برقراری</strong> آن افزایش می‌یابد.</li>\n  <li>در مدت‌های طولانی، آستانهٔ فیبریلاسیون بطنی تقریباً به مقدار ثابتی می‌رسد (در متناوب ۵۰/۶۰ هرتز در حدود چند ده میلی‌آمپر) و در مدت‌های کوتاه، با کاهش زمان برقراری، آستانه بالا می‌رود.</li>\n  <li>منحنی‌های جریان / زمان (شکل‌های صفحات ۱۹۵ تا ۱۹۸) برای جدا کردن پهنه‌های خطرناک از بی‌خطر به کار می‌روند، ولی — چنان‌که در ۵۰۱-۱ گفته شد — برای پیشگیری عملی از برق‌زدگی قابل استفاده نیستند.</li>\n</ul>\n<p>در پایان بند ۵۲۱ فرض می‌شود که انتخاب <strong>۰٫۵ میلی‌آمپر</strong> برای مقدار آستانهٔ درک مناسب است (ص ۱۹۵).</p>\n\n<h3>۵۲۲ — شدت جریان آستانهٔ رهایی (threshold of let-go) (ص ۱۹۵)</h3>\n<p>حداکثر شدت جریانی که فردی که الکترودی را در دست دارد قادر است آن را رها کند، به چند عامل بستگی دارد:</p>\n<ol>\n  <li>سطحی از بدن که با الکترود در تماس است؛</li>\n  <li>شکل و اندازهٔ الکترود؛</li>\n  <li>مشخصه‌های فیزیولوژیکی فردی.</li>\n</ol>\n<p>فرض می‌شود که انتخاب <strong>۱۰ میلی‌آمپر</strong> برای این مقدار مناسب است.</p>\n\n<h3>۵۲۳ — شدت جریان آستانهٔ فیبریلاسیون بطنی (threshold of ventricular fibrillation) (ص ۱۹۵)</h3>\n<p>علت اصلی مرگ در اثر برق‌گرفتگی، فیبریلاسیون بطنی (ventricular fibrillation) به حساب می‌آید. شدت جریان آستانهٔ فیبریلاسیون بطنی به عوامل زیر بستگی دارد:</p>\n<ol>\n  <li>کالبد انسان؛</li>\n  <li>سلامت و وضعیت کار قلب؛</li>\n  <li>مدت زمان عبور جریان؛</li>\n  <li>مسیر عبور جریان در بدن؛</li>\n  <li>نوع جریان (متناوب و فرکانس آن — مستقیم و تموج آن).</li>\n</ol>\n<ul>\n  <li>در مورد جریان متناوب ۵۰ تا ۶۰ هرتز، اگر مدت از مقادیر آستانه‌ای در فرکانس f به همان مقدار آستانه‌ای که در فرکانس ۵۰ یا ۶۰ هرتز دیده می‌شود.\n</div>\n<ul>\n  <li>برای ضریب فرکانس (F<sub>f</sub>) <strong>آستانهٔ درک</strong> ← شکل ۵۴۱-۱؛</li>\n  <li>برای ضریب فرکانس (F<sub>f</sub>) <strong>آستانهٔ رهایی</strong> ← شکل ۵۴۱-۲؛</li>\n  <li>برای مدت برقراری بیش از یک سیکل کار قلب، ضریب فرکانس (F<sub>f</sub>) <strong>آستانهٔ فیبریلاسیون بطنی</strong> برای مسیر جریان طولی ← شکل ۵۴۱-۳؛</li>\n  <li>برای مدت‌های کوتاه‌تر از یک سیکل کار قلب، <strong>اطلاعات تجربی وجود ندارد</strong>.</li>\n</ul>\n\n<figure>\n<svg viewBox=\"0 0 800 400\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" aria-label=\"شکل ۵۴۱-۱ تا ۵۴۱-۳ ضریب فرکانس بر حسب فرکانس\">\n  <style>\n    .ax{stroke:#1c2733;stroke-width:2;fill:none}\n    .gr{stroke:#d8e0e8;stroke-width:1}\n    .c1{stroke:#0b6e4f;stroke-width:2.8;fill:none}\n    .c2{stroke:#0f4c81;stroke-width:2.8;fill:none}\n    .c3{stroke:#b03030;stroke-width:2.8;fill:none}\n    .tk{font:12px Tahoma,sans-serif;fill:#1c2733}\n    .lb{font:12px Tahoma,sans-serif;fill:#1c2733}\n    .cl{font:13px Tahoma,sans-serif;font-weight:bold}\n  </style>\n  <line class=\"gr\" x1=\"50\" y1=\"330\" x2=\"590\" y2=\"330\"/>\n  <line class=\"gr\" x1=\"50\" y1=\"244\" x2=\"590\" y2=\"244\"/>\n  <line class=\"gr\" x1=\"50\" y1=\"158\" x2=\"590\" y2=\"158\"/>\n  <line class=\"gr\" x1=\"50\" y1=\"72\" x2=\"590\" y2=\"72\"/>\n  <line class=\"ax\" x1=\"50\" y1=\"35\" x2=\"50\" y2=\"350\"/>\n  <line class=\"ax\" x1=\"50\" y1=\"350\" x2=\"600\" y2=\"350\"/>\n  <!-- y ticks -->\n  <text class=\"tk\" x=\"40\" y=\"335\" text-anchor=\"end\">۱</text>\n  <text class=\"tk\" x=\"40\" y=\"248\" text-anchor=\"end\">۵</text>\n  <text class=\"tk\" x=\"40\" y=\"162\" text-anchor=\"end\">۱۰</text>\n  <text class=\"tk\" x=\"40\" y=\"76\" text-anchor=\"end\">۱۵</text>\n  <!-- x ticks -->\n  <text class=\"tk\" x=\"70\" y=\"370\" text-anchor=\"middle\">۵۰/۶۰</text>\n  <text class=\"tk\" x=\"189\" y=\"370\" text-anchor=\"middle\">۱۰۰</text>\n  <text class=\"tk\" x=\"308\" y=\"370\" text-anchor=\"middle\">۲۰۰</text>\n  <text class=\"tk\" x=\"381\" y=\"370\" text-anchor=\"middle\">۳۰۰</text>\n  <text class=\"tk\" x=\"462\" y=\"370\" text-anchor=\"middle\">۵۰۰</text>\n  <text class=\"tk\" x=\"590\" y=\"370\" text-anchor=\"middle\">۱۰۰۰</text>\n  <!-- Ff curves -->\n  <polyline class=\"c1\" points=\"70,330 189,326.5 308,325.7 381,324 462,321 590,308\"/>\n  <polyline class=\"c2\" points=\"70,330 189,328 308,325 381,323 462,319 590,315\"/>\n  <polyline class=\"c3\" points=\"70,330 189,311 308,276 381,244 462,180 590,30\"/>\n  <!-- labels -->\n  <text class=\"cl\" x=\"625\" y=\"48\" fill=\"#b03030\" text-anchor=\"end\">Ff فیبریلاسیون بطنی</text>\n  <text class=\"cl\" x=\"625\" y=\"305\" fill=\"#0b6e4f\" text-anchor=\"end\">Ff درک</text>\n  <text class=\"cl\" x=\"625\" y=\"325\" fill=\"#0f4c81\" text-anchor=\"end\">Ff رهایی</text>\n  <text class=\"lb\" x=\"470\" y=\"392\">فرکانس f (Hz)</text>\n  <text class=\"lb\" x=\"45\" y=\"30\" text-anchor=\"end\">ضریب فرکانس Ff</text>\n</svg>\n<figcaption>شکل ۵۴۱-۱ تا ۵۴۱-۳ — تغییرات ضریب فرکانس F<sub>f</sub> برحسب فرکانس برای آستانه‌های درک، رهایی و فیبریلاسیون بطنی (نمودار شماتیک؛ شکل‌های اصلی: ص ۲۰۴ و ۲۰۵)</figcaption>\n</figure>\n\n<table>\n  <caption>خواندن شکل‌های ۵۴۱-۱ تا ۵۴۱-۳ (ص ۲۰۴ و ۲۰۵)</caption>\n  <thead><tr><th>موضوع</th><th class=\"r\">نکته</th></tr></thead>\n  <tbody>\n    <tr><td>شکل ۵۴۱-۱ — آستانهٔ درک</td><td class=\"r\">F<sub>f</sub> تا حدود ۱۰۰ هرتز تقریباً ۱ است؛ سپس بالا می‌رود و در ۱۰۰۰ هرتز به حدود ۲ می‌رسد.</td></tr>\n    <tr><td>شکل ۵۴۱-۲ — آستانهٔ رهایی</td><td class=\"r\">روند صعودی مشابه؛ در ۱۰۰۰ هرتز به حدود ۱٫۶ می‌رسد.</td></tr>\n    <tr><td>شکل ۵۴۱-۳ — آستانهٔ فیبریلاسیون بطنی</td><td class=\"r\">برای مدت بیش از یک سیکل کار قلب و مسیر طولی جریان؛ در ۱۰۰۰ هرتز به حدود ۱۵ می‌رسد.</td></tr>\n  </tbody>\n</table>\n<p class=\"page-ref\">یعنی در فرکانس‌های بالاتر، برای ایجاد همان اثر، شدت جریان بیشتری لازم است؛ ضریب F<sub>f</sub> نشان می‌دهد آن آستانه چند برابر حالت ۵۰/۶۰ هرتز شده است.</p>\n\n<!-- ===================== 55 ===================== -->\n<h2 id=\"s55\">۵۵ — آثار عبور جریان‌هایی غیر از جریان متناوب و جریان مستقیم از بدن انسان (ص ۲۰۳)</h2>\n<p>علاوه بر جریان‌های متناوب و مستقیم، انواع جریان‌های دیگر وجود دارند که نحوهٔ اثر آن‌ها بر انسان متفاوت است. استاندارد <strong>IEC 479-2</strong> حاوی مطالبی در این زمینه است که در اینجا چند عنوان از آن‌ها ذکر می‌شود
-
+  {
+  "id": 5,
+  "title": "فصل ۵: اثرهای عبور جریان برق از بدن انسان - صفحات ۱۸۷ تا ۲۰۵",
+  "summary": "شامل درسنامه کامل فصل پنجم (اثرهای عبور جریان برق از بدن انسان) از صفحه ۱۸۷ تا ۲۰۵ کتاب «راهنمای مبحث ۱۳ مقررات ملی ساختمان»، شامل پیش‌گفتار و مقدمه، کلیات و اصول اولیه (IEC 479)، ساختار امپدانس بدن (Z<sub>T</sub>) و اجزای آن (Z<sub>P1</sub>، Z<sub>i</sub>، Z<sub>P2</sub>)، امپدانس پوست (Z<sub>P</sub>) و امپدانس داخلی (Z<sub>i</sub>)، تحلیل مسیرهای جریان و امپدانس دست‌به‌دست (۱۰۰٪)، تحلیل آماری صدکی امپدانس (جدول ۵-۱)، اثر رطوبت، آستانه‌های درک (۰٫۵mA)، رهایی (۱۰mA) و فیبریلاسیون بطنی، نواحی خطر جریان متناوب (جدول ۵-۲) و جریان مستقیم (جدول ۵-۴)، ضریب جریان قلب (F<sub>L</sub>) و جدول ۵-۳، ضریب تعدیل (k)، اثرات فرکانس‌های بالا و ضریب فرکانس (F<sub>f</sub>)، همراه با ۷ شکل و ۱۰ جدول مطابق کتاب، و ۲۰ سؤال سطح یک (سخت) و ۴۰ سؤال سطح دو (خیلی سخت) با کلید و راهنمای ارجاع به صفحهٔ کتاب.",
+  "content": "<div class=\"ch5\" dir=\"rtl\">\n<style>\n.ch5{direction:rtl;text-align:right;font-family:'Vazirmatn',Tahoma,\"Segoe UI\",Arial,sans-serif;color:#1c2733;line-height:1.9;font-size:15px}\n.ch5 h2{font-size:20px;color:#0f4c81;border-bottom:2px solid #d8e0e8;padding-bottom:6px;margin:30px 0 12px}\n.ch5 h3{font-size:17px;color:#17405f;margin:22px 0 8px}\n.ch5 h4{font-size:15.5px;color:#23526f;margin:16px 0 6px}\n.ch5 p{margin:8px 0}\n.ch5 ul,.ch5 ol{margin:8px 0;padding-right:22px}\n.ch5 li{margin:4px 0}\n.ch5 .note{background:#f4f7fa;border-right:4px solid #0f4c81;padding:10px 14px;border-radius:6px;margin:12px 0}\n.ch5 .warn{background:#fff7e0;border-right:4px solid #c98a00;padding:10px 14px;border-radius:6px;margin:12px 0;color:#4d3a10}\n.ch5 table{border-collapse:collapse;width:100%;margin:12px 0;font-size:14.5px}\n.ch5 caption{caption-side:top;font-weight:bold;text-align:right;padding:6px 2px;color:#17405f}\n.ch5 th,.ch5 td{border:1px solid #d8e0e8;padding:7px 9px;text-align:center}\n.ch5 thead th{background:#e7eef5;color:#12334d}\n.ch5 tbody tr:nth-child(even){background:#fafcfe}\n.ch5 td.r,.ch5 th.r{text-align:right}\n.ch5 .formula{font-family:\"Times New Roman\",serif;font-size:20px;direction:ltr;text-align:center;margin:10px 0;letter-spacing:.5px}\n.ch5 figure{margin:18px auto;border:1px solid #d8e0e8;border-radius:10px;padding:12px;background:#fcfdfe;max-width:760px}\n.ch5 figure svg{display:block;margin:0 auto;max-width:100%;height:auto}\n.ch5 svg text{font-family:'Vazirmatn',Tahoma,sans-serif !important}\n.ch5 figcaption{text-align:center;font-size:13.5px;color:#5b6b7c;margin-top:8px}\n.ch5 .page-ref{color:#5b6b7c;font-size:13px}\n</style>\n<h2 id=\"s500\">۵۰۰ — پیش‌گفتار و مقدمه</h2>\n\n<h3>۵۰۰-۱ ملاحظات عمومی</h3>\n<ul>\n  <li>مهم‌ترین خطر برق، <strong>بروز برق‌زدگی در موجودات زنده در نتیجهٔ تماس با برق</strong> است.</li>\n  <li>در فصل ششم دربارهٔ روش‌های جلوگیری از برقراری تماس، یا قطع برق در صورت بروز تماس صحبت خواهد شد.</li>\n  <li>برای درک این روش‌ها لازم است قدری دربارهٔ نحوهٔ اثر برق بر انسان مطالعه شود تا علت انجام این یا آن کار برای احراز ایمنی معلوم گردد.</li>\n</ul>\n\n<h3>۵۰۰-۲ مقدمه</h3>\n<ul>\n  <li>پیش از ورود <strong>IEC</strong> (کمیسیون بین‌المللی الکتروتکنیک) به میدان تهیهٔ مقررات ایمنی در برابر برق‌زدگی، ملل مختلف مطالعات گسترده‌ای انجام داده بودند؛ ولی به علت وجود اختلاف در سلیقه‌ها و نگرش‌ها، این مطالعات هیچ‌گاه همفکری لازم بین ملل را ایجاد نکرد.</li>\n  <li>IEC با تهیهٔ استاندارد <strong>IEC 479</strong> به این اختلافات پایان داد. نخستین چاپ آن در سال <strong>۱۹۷۴</strong> منتشر شد.</li>\n  <li>این مدرک، راهنمای تهیهٔ مدارک ایمنی در برق است.</li>\n  <li>متن کامل اصل استاندارد (یا مشابه فارسی آن) توسط <strong>مؤسسهٔ استاندارد و تحقیقات صنعتی ایران (ISIRI)</strong> منتشر می‌شود.</li>\n  <li>استاندارد IEC 479 شامل چند قسمت است و تأثیر انواع جریان‌ها را روی بدن انسان بررسی می‌کند:\n    <ol>\n      <li>جریان متناوب؛</li>\n      <li>جریان مستقیم؛</li>\n      <li>جریان‌ها (جریانات) مخصوص.</li>\n    </ol>\n  </li>\n</ul>\n\n<!-- ===================== 501 ===================== -->\n<h2 id=\"s501\">۵۰۱ — کلیات</h2>\n\n<h3>۵۰۱-۱ اصول اولیه</h3>\n<ul>\n  <li>نتایج مطالعات برق‌زدگی بر آزمایش‌هایی استوار است که بر روی حیوانات انجام شده و در بعضی موارد نادر، بر انسان زنده به عمل آمده است.</li>\n  <li>این نتایج <strong>محافظه‌کارانه</strong> است و بدون توجه به سن افراد قابل استفاده است (کودکان هم مشمول آن‌اند).</li>\n  <li>آنچه سبب برق‌زدگی می‌شود، <strong>عبور جریان برق از بدن انسان</strong> است؛ اما در عمل <strong>ولتاژ</strong> را مقصر اصلی می‌دانند.</li>\n  <li>سخن گفتن دربارهٔ جریان، مستقل از ولتاژ، بی‌معناست؛ رابطهٔ این دو ناگسستنی و بسیار ساده است:</li>\n</ul>\n<div class=\"formula\">U = I Z</div>\n<p>در این رابطه <strong>Z</strong> نمایندهٔ امپدانس بدن انسان است. این کمیت از یک طرف عددی آماری است و از طرف دیگر مقدار ثابتی ندارد؛ موضوعی است جداگانه و اولین مورد بحث در ادامه است.</p>\n\n<h4>عوامل مؤثر بر خطر برق‌زدگی</h4>\n<p>خطرات برق‌زدگی بستگی دارد به:</p>\n<ol>\n  <li><strong>مسیر جریان از بدن</strong>؛</li>\n  <li><strong>شدت جریان</strong>؛</li>\n  <li><strong>طول زمان برقراری</strong> آن.</li>\n</ol>\n<p>در این فصل، منحنی‌های جریان / زمان از نظر جداسازی مناطق خطرناک و بی‌خطر مورد بحث قرار می‌گیرند؛ اما باید توجه شود که این منحنی‌ها برای پیشگیری از برق‌زدگی قابل استفادهٔ عملی نیستند.</p>\n\n<h4>ملاک تأمین ایمنی</h4>\n<ul>\n  <li>تعیین مقداری برای <strong>ولتاژ تماس U<sub>T</sub></strong> (که از حاصل‌ضرب امپدانس <strong>Z<sub>T</sub></strong> بدن در شدت جریان <strong>I<sub>B</sub></strong> به دست می‌آید) در برابر زمان برقراری <strong>t</strong>.</li>\n  <li>باید در نظر گرفت که رابطهٔ ولتاژ با شدت جریان خطی نیست، زیرا امپدانس بدن بستگی به ولتاژ تماس دارد.</li>\n  <li>توضیح دربارهٔ ولتاژ تماس U<sub>T</sub> و مفاهیم دیگر در زمینهٔ فصل ششم آمده است.</li>\n</ul>\n\n<!-- ===================== 51 ===================== -->\n<h2 id=\"s51\">۵۱ — امپدانس بدن انسان</h2>\n\n<h3>۵۱۰ — مشخصه‌های مقاومت بدن انسان و ساختار آن</h3>\n<p>امپدانس کل بدن انسان <strong>Z<sub>T</sub></strong> از سه قسمت تشکیل شده است:</p>\n<ul>\n  <li><strong>Z<sub>p1</sub></strong>: امپدانس پوست در قسمت ورودی جریان؛</li>\n  <li><strong>Z<sub>i</sub></strong>: امپدانس داخلی بدن؛</li>\n  <li><strong>Z<sub>p2</sub></strong>: امپدانس پوست در قسمت خروجی جریان.</li>\n</ul>\n<p>امپدانس‌های ورودی و خروجی (پوست) مشابه هم هستند. بنابراین:</p>\n<div class=\"formula\">Z<sub>T</sub> = Z<sub>p1</sub> + Z<sub>i</sub> + Z<sub>p2</sub></div>\n\n<figure>\n<svg viewBox=\"0 0 600 400\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" aria-label=\"شکل ۵۱۰-۱ اجزای سازنده امپدانس بدن\">\n  <style>\n    .ln{stroke:#1c2733;stroke-width:2;fill:none}\n    .dash{stroke:#1c2733;stroke-width:2;fill:none;stroke-dasharray:6 5}\n    .lb{font:14px Tahoma,sans-serif;fill:#1c2733}\n    .lbb{font:15px Tahoma,sans-serif;fill:#0f4c81;font-weight:bold}\n    .sm{font:12px Tahoma,sans-serif;fill:#5b6b7c}\n  </style>\n  <!-- terminals and main wire -->\n  <line class=\"ln\" x1=\"220\" y1=\"20\" x2=\"220\" y2=\"45\"/>\n  <line class=\"ln\" x1=\"220\" y1=\"355\" x2=\"220\" y2=\"380\"/>\n  <text class=\"sm\" x=\"232\" y=\"34\">ورودی جریان</text>\n  <text class=\"sm\" x=\"232\" y=\"374\">خروجی جریان</text>\n\n  <!-- Zp1 block: parallel R and C, y 45..120 -->\n  <line class=\"ln\" x1=\"220\" y1=\"45\" x2=\"220\" y2=\"50\"/>\n  <line class=\"ln\" x1=\"220\" y1=\"50\" x2=\"150\" y2=\"50\"/>\n  <line class=\"ln\" x1=\"220\" y1=\"50\" x2=\"290\" y2=\"50\"/>\n  <!-- left branch resistor -->\n  <line class=\"ln\" x1=\"150\" y1=\"50\" x2=\"150\" y2=\"68\"/>\n  <rect x=\"140\" y=\"68\" width=\"20\" height=\"34\" fill=\"#fff\" stroke=\"#1c2733\" stroke-width=\"2\"/>\n  <line class=\"ln\" x1=\"150\" y1=\"102\" x2=\"150\" y2=\"120\"/>\n  <!-- right branch capacitor -->\n  <line class=\"ln\" x1=\"290\" y1=\"50\" x2=\"290\" y2=\"78\"/>\n  <line class=\"ln\" x1=\"274\" y1=\"78\" x2=\"306\" y2=\"78\"/>\n  <line class=\"ln\" x1=\"274\" y1=\"88\" x2=\"306\" y2=\"88\"/>\n  <line class=\"ln\" x1=\"290\" y1=\"88\" x2=\"290\" y2=\"120\"/>\n  <!-- join -->\n  <line class=\"ln\" x1=\"150\" y1=\"120\" x2=\"290\" y2=\"120\"/>\n  <line class=\"ln\" x1=\"220\" y1=\"120\" x2=\"220\" y2=\"130\"/>\n  <!-- brace Zp1 -->\n  <path class=\"ln\" d=\"M335 55 h10 v60 h-10\"/>\n  <text class=\"lbb\" x=\"352\" y=\"92\">Zp1</text>\n\n  <!-- Zi block: dashed box with R and C, y 130..220 -->\n  <rect class=\"dash\" x=\"130\" y=\"130\" width=\"180\" height=\"90\" rx=\"4\"/>\n  <!-- internal R and C parallel -->\n  <line class=\"ln\" x1=\"220\" y1=\"130\" x2=\"220\" y2=\"140\"/>\n  <line class=\"ln\" x1=\"220\" y1=\"140\" x2=\"175\" y2=\"140\"/>\n  <line class=\"ln\" x1=\"220\" y1=\"140\" x2=\"265\" y2=\"140\"/>\n  <line class=\"ln\" x1=\"175\" y1=\"140\" x2=\"175\" y2=\"158\"/>\n  <rect x=\"166\" y=\"158\" width=\"18\" height=\"30\" fill=\"#fff\" stroke=\"#1c2733\" stroke-width=\"2\"/>\n  <line class=\"ln\" x1=\"175\" y1=\"188\" x2=\"175\" y2=\"210\"/>\n  <line class=\"ln\" x1=\"265\" y1=\"140\" x2=\"265\" y2=\"164\" stroke-dasharray=\"4 4\"/>\n  <line class=\"ln\" x1=\"251\" y1=\"164\" x2=\"279\" y2=\"164\" stroke-dasharray=\"4 4\"/>\n  <line class=\"ln\" x1=\"251\" y1=\"172\" x2=\"279\" y2=\"172\" stroke-dasharray=\"4 4\"/>\n  <line class=\"ln\" x1=\"265\" y1=\"172\" x2=\"265\" y2=\"210\" stroke-dasharray=\"4 4\"/>\n  <line class=\"ln\" x1=\"175\" y1=\"210\" x2=\"265\" y2=\"210\"/>\n  <line class=\"ln\" x1=\"220\" y1=\"210\" x2=\"220\" y2=\"220\"/>\n  <!-- brace Zi -->\n  <path class=\"ln\" d=\"M335 140 h10 v70 h-10\"/>\n  <text class=\"lbb\" x=\"352\" y=\"180\">Zi</text>\n  <text class=\"sm\" x=\"348\" y=\"198\" text-anchor=\"end\">(مدار واقعی: خط‌چین)</text>\n\n  <!-- Zp2 block: y 220..310 -->\n  <line class=\"ln\" x1=\"220\" y1=\"220\" x2=\"220\" y2=\"225\"/>\n  <line class=\"ln\" x1=\"220\" y1=\"225\" x2=\"150\" y2=\"225\"/>\n  <line class=\"ln\" x1=\"220\" y1=\"225\" x2=\"290\" y2=\"225\"/>\n  <line class=\"ln\" x1=\"150\" y1=\"225\" x2=\"150\" y2=\"243\"/>\n  <rect x=\"140\" y=\"243\" width=\"20\" height=\"34\" fill=\"#fff\" stroke=\"#1c2733\" stroke-width=\"2\"/>\n  <line class=\"ln\" x1=\"150\" y1=\"277\" x2=\"150\" y2=\"295\"/>\n  <line class=\"ln\" x1=\"290\" y1=\"225\" x2=\"290\" y2=\"253\"/>\n  <line class=\"ln\" x1=\"274\" y1=\"253\" x2=\"306\" y2=\"253\"/>\n  <line class=\"ln\" x1=\"274\" y1=\"263\" x2=\"306\" y2=\"263\"/>\n  <line class=\"ln\" x1=\"290\" y1=\"263\" x2=\"290\" y2=\"295\"/>\n  <line class=\"ln\" x1=\"150\" y1=\"295\" x2=\"290\" y2=\"295\"/>\n  <line class=\"ln\" x1=\"220\" y1=\"295\" x2=\"220\" y2=\"310\"/>\n  <line class=\"ln\" x1=\"220\" y1=\"310\" x2=\"220\" y2=\"355\"/>\n  <path class=\"ln\" d=\"M335 230 h10 v65 h-10\"/>\n  <text class=\"lbb\" x=\"352\" y=\"268\">Zp2</text>\n\n  <!-- total brace ZT -->\n  <path class=\"ln\" d=\"M420 55 h12 v240 h-12\"/>\n  <text class=\"lbb\" x=\"442\" y=\"180\" style=\"font-size:18px\">ZT</text>\n  <text class=\"sm\" x=\"445\" y=\"224\" text-anchor=\"end\">امپدانس کل بدن</text>\n\n  <!-- labels bottom -->\n  <text class=\"lb\" x=\"30\" y=\"335\" text-anchor=\"end\">امپدانس پوست بدن: Zp1 و Zp2</text>\n  <text class=\"lb\" x=\"30\" y=\"356\" text-anchor=\"end\">امپدانس داخلی بدن: Zi</text>\n  <text class=\"lb\" x=\"30\" y=\"377\" text-anchor=\"end\">امپدانس کل بدن: ZT</text>\n  <line class=\"ln\" x1=\"220\" y1=\"50\" x2=\"420\" y2=\"50\" stroke-dasharray=\"3 6\" opacity=\".35\"/>\n</svg>\n<figcaption>شکل ۵۱۰-۱ — اجزای سازندهٔ امپدانس (مقاومت) بدن انسان: مدار معادل Z<sub>p1</sub> + Z<sub>i</sub> + Z<sub>p2</sub> = Z<sub>T</sub> (ص ۱۸۹ و ۱۹۰)</figcaption>\n</figure>\n\n<h3>۵۱۱ — امپدانس پوست بدن انسان (Z<sub>p</sub>) و ساختار آن</h3>\n<ul>\n  <li>مقاومت پوست را می‌توان به صورت <strong>تعداد بیشماری مقاومت و خازن که به طور موازی با هم قرار گرفته‌اند</strong> تصور نمود.</li>\n  <li>ساختار آن: <strong>لایه‌ای از نیم‌هادی</strong> و <strong>المان‌های کوچک هادی</strong>.</li>\n  <li>از مشخصه‌های امپدانس پوست این است که با زیاد کردن جریان عبوری از بدن، از مقدار مقاومت کاسته می‌شود.</li>\n  <li>اصولاً امپدانس پوست بدن به موارد زیر بستگی دارد:</li>\n</ul>\n<table>\n  <caption>عوامل مؤثر بر امپدانس پوست بدن (بند ۵۱۱، ص ۱۸۹)</caption>\n  <thead><tr><th>ردیف</th><th class=\"r\">عامل</th><th>ردیف</th><th class=\"r\">عامل</th></tr></thead>\n  <tbody>\n    <tr><td>۱</td><td class=\"r\">ولتاژ</td><td>۵</td><td class=\"r\">فشار کنتاکت</td></tr>\n    <tr><td>۲</td><td class=\"r\">فرکانس</td><td>۶</td><td class=\"r\">درجهٔ رطوبت پوست</td></tr>\n    <tr><td>۳</td><td class=\"r\">زمان برقراری جریان</td><td>۷</td><td class=\"r\">دما</td></tr>\n    <tr><td>۴</td><td class=\"r\">سطح کنتاکت</td><td></td><td></td></tr>\n  </tbody>\n</table>\n<ul>\n  <li><strong>برای ولتاژهای تا ۵۰ ولت:</strong> امپدانس پوست، حتی در مورد یک فرد معین، بستگی زیادی به سطح کنتاکت‌های تماس، دما و تنفس دارد.</li>\n  <li><strong>برای ولتاژهای بالاتر، بین ۵۰ تا ۱۰۰ ولت:</strong> امپدانس پوست به مقدار قابل ملاحظه‌ای کاهش یافته و در صورت یاره‌شدن، تقریباً برابر صفر می‌شود (شکست الکتریکی پوست).</li>\n  <li><strong>اثر فرکانس:</strong> با زیاد شدن فرکانس، امپدانس پوست کاهش می‌یابد.</li>\n</ul>\n\n<h3>۵۱۲ — امپدانس داخلی بدن انسان (Z<sub>i</sub>) و ساختار آن</h3>\n<ul>\n  <li>مؤلفهٔ امپدانس داخلی بدن عمدتاً <strong>مقاومتی</strong> است و مؤلفهٔ خازنی آن در برابر مؤلفهٔ مقاومتی کوچک است؛ به همین سبب می‌توان آن را مقاومت دانست.</li>\n  <li>با وجود این، برای کامل بودن موضوع، در شکل ۵۱۰-۱ مدار واقعی امپدانس داخلی به صورت <strong>خط‌چین</strong> نشان داده شده است.</li>\n  <li>مقدار مقاومت داخلی بدن <strong>تا حد زیادی به مسیر عبور جریان در بدن</strong> (دست به دست، دست به پا و غیره) و <strong>تا حد کمی به سطح کنتاکت‌ها</strong> بستگی دارد.</li>\n  <li>اگر سطح تماس بسیار کوچک (در حد چند میلی‌متر مربع) باشد، مقاومت داخلی بدن مقدار بیشتری را به خود می‌گیرد.</li>\n  <li>شکل ۵۱۲-۱ مقاومت بدن را برای مسیرهای مختلف عبور جریان نشان می‌دهد.</li>\n</ul>\n\n<figure>\n<svg viewBox=\"0 0 900 430\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" aria-label=\"شکل ۵۱۲-۱ مقاومت داخلی بدن برای مسیرهای مختلف\">\n  <style>\n    .b{fill:#eef3f8;stroke:#2b4a63;stroke-width:2}\n    .c{fill:#fff;stroke:#2b4a63;stroke-width:1.6}\n    .t{font:13px Tahoma,sans-serif;fill:#12334d;text-anchor:middle;font-weight:bold}\n    .tx{font:12px Tahoma,sans-serif;fill:#1c2733}\n    .hd{font:14px Tahoma,sans-serif;fill:#0f4c81;font-weight:bold}\n  </style>\n  <!-- head -->\n  <ellipse class=\"b\" cx=\"250\" cy=\"52\" rx=\"24\" ry=\"30\"/>\n  <!-- neck -->\n  <rect class=\"b\" x=\"238\" y=\"82\" width=\"24\" height=\"18\"/>\n  <!-- torso -->\n  <path class=\"b\" d=\"M205 100 L295 100 L305 240 L195 240 Z\"/>\n  <!-- arms -->\n  <path class=\"b\" d=\"M205 104 L165 150 L150 225 L168 228 L184 160 L209 126 Z\"/>\n  <path class=\"b\" d=\"M295 104 L335 150 L350 225 L332 228 L316 160 L291 126 Z\"/>\n  <!-- legs -->\n  <path class=\"b\" d=\"M198 240 L238 240 L234 420 L208 420 Z\"/>\n  <path class=\"b\" d=\"M262 240 L302 240 L292 420 L266 420 Z\"/>\n\n  <!-- circles with values -->\n  <g class=\"c\"><circle cx=\"250\" cy=\"52\" r=\"19\"/></g>\n  <text class=\"t\" x=\"250\" y=\"48\">۵۰</text><text class=\"t\" x=\"250\" y=\"62\" style=\"font-weight:normal\">(۳۰)</text>\n\n  <g class=\"c\"><circle cx=\"250\" cy=\"90\" r=\"17\"/></g>\n  <text class=\"t\" x=\"250\" y=\"86\">۴۰</text><text class=\"t\" x=\"250\" y=\"99\" style=\"font-weight:normal\">(۲۰)</text>\n\n  <g class=\"c\"><circle cx=\"250\" cy=\"150\" r=\"17\"/></g>\n  <text class=\"t\" x=\"250\" y=\"146\">۴۵</text><text class=\"t\" x=\"250\" y=\"159\" style=\"font-weight:normal\">(۲۳)</text>\n\n  <g class=\"c\"><circle cx=\"250\" cy=\"205\" r=\"17\"/></g>\n  <text class=\"t\" x=\"250\" y=\"201\">۵۰</text><text class=\"t\" x=\"250\" y=\"214\" style=\"font-weight:normal\">(۲۵)</text>\n\n  <g class=\"c\"><circle cx=\"181\" cy=\"150\" r=\"16\"/></g>\n  <text class=\"t\" x=\"181\" y=\"155\">۶۰</text>\n\n  <g class=\"c\"><circle cx=\"161\" cy=\"203\" r=\"16\"/></g>\n  <text class=\"t\" x=\"161\" y=\"208\">۷۵</text>\n\n  <g class=\"c\"><circle cx=\"149\" cy=\"243\" r=\"17\"/></g>\n  <text class=\"t\" x=\"149\" y=\"248\">۱۰۰</text>\n\n  <g class=\"c\"><circle cx=\"223\" cy=\"290\" r=\"16\"/></g>\n  <text class=\"t\" x=\"223\" y=\"295\">۸۰</text>\n  <text class=\"tx\" x=\"265\" y=\"295\">(۳۵)</text>\n\n  <g class=\"c\"><circle cx=\"220\" cy=\"355\" r=\"16\"/></g>\n  <text class=\"t\" x=\"220\" y=\"360\">۷۰</text>\n  <text class=\"tx\" x=\"262\" y=\"360\">(۴۵)</text>\n\n  <g class=\"c\"><circle cx=\"281\" cy=\"360\" r=\"16\"/></g>\n  <text class=\"t\" x=\"281\" y=\"365\">۷۵</text>\n  <text class=\"tx\" x=\"318\" y=\"365\">(۵۰)</text>\n\n  <g class=\"c\"><circle cx=\"279\" cy=\"415\" r=\"16\"/></g>\n  <text class=\"t\" x=\"279\" y=\"412\">۱۰۰</text>\n  <text class=\"tx\" x=\"316\" y=\"425\">(۷۵)</text>\n\n  <!-- notes -->\n  <line x1=\"440\" y1=\"30\" x2=\"440\" y2=\"400\" stroke=\"#d8e0e8\"/>\n  <text class=\"hd\" x=\"470\" y=\"52\" text-anchor=\"end\">راهنمای شکل:</text>\n  <text class=\"tx\" x=\"470\" y=\"80\" text-anchor=\"end\">۱ـ امپدانس بین یک دست و دست دیگر = ۱۰۰٪</text>\n  <text class=\"tx\" x=\"470\" y=\"106\" text-anchor=\"end\">۲ـ امپدانس یک دست به اعضای نشان‌داده‌شده</text>\n  <text class=\"tx\" x=\"470\" y=\"126\" text-anchor=\"end\">نسبت به امپدانس دست به دست سنجیده می‌شود.</text>\n  <text class=\"tx\" x=\"470\" y=\"156\" text-anchor=\"end\">۳ـ اعداد هر انتز مربوط به مسیری است</text>\n  <text class=\"tx\" x=\"470\" y=\"176\" text-anchor=\"end\">بین دو دست و عضو مشخص‌شده.</text>\n  <text class=\"tx\" x=\"470\" y=\"206\" text-anchor=\"end\">۴ـ یک دست به هر دو پا = ۷۵٪</text>\n  <text class=\"tx\" x=\"470\" y=\"232\" text-anchor=\"end\">امپدانس دست به دست است.</text>\n  <text class=\"tx\" x=\"470\" y=\"262\" text-anchor=\"end\">۵ـ دو دست به هر دو پا = ۵۰٪</text>\n  <text class=\"tx\" x=\"470\" y=\"288\" text-anchor=\"end\">امپدانس دست به دست است.</text>\n  <text class=\"tx\" x=\"470\" y=\"318\" text-anchor=\"end\">مبنای صددرصد: مسیر دست به دست</text>\n</svg>\n<figcaption>شکل ۵۱۲-۱ — مقاومت داخلی بدن انسان بر حسب درصد امپدانس دست به دست، برای مسیرهای مختلف (ص ۱۹۱)</figcaption>\n</figure>\n\n<h3>۵۱۳ — امپدانس کل بدن انسان (Z<sub>T</sub>)</h3>\n<ul>\n  <li>از شکل ۵۱۰-۱ واضح است که مقاومت کل بدن شامل <strong>مؤلفه‌های مقاومتی و خازنی</strong> است.</li>\n  <li>برای ولتاژهای تماس تا ۵۰ ولت، به دلیل تغییرات زیاد در امپدانس پوست، امپدانس کل Z<sub>T</sub> هم شدیداً در تغییر است.</li>\n  <li>با رشد تدریجی ولتاژ تماس، امپدانس کل هم به تدریج کمتر به امپدانس پوست وابستگی نشان می‌دهد و با بروز پارگی در پوست، برابر امپدانس داخلی بدن Z<sub>i</sub> می‌شود.</li>\n  <li>چون امپدانس پوست Z<sub>p</sub> وابسته به فرکانس است، در نتیجه امپدانس کل بدن Z<sub>T</sub> در برابر <strong>جریان مستقیم بیشتر</strong> از امپدانس آن در برابر جریان متناوب است و با بالا رفتن فرکانس، از مقدار آن کاسته می‌شود.</li>\n</ul>\n\n<h3>۵۱۴ — مقاومت اولیهٔ بدن انسان (R<sub>i</sub>)</h3>\n<ul>\n  <li>مقدار مقاومت اولیهٔ بدن از این نظر مهم است که <strong>در لحظهٔ برقراری جریان، خازن‌های تشکیل‌دهندهٔ پوست هنوز پر نیستند</strong>؛ برای همین امپدانس پوست Z<sub>p</sub> بسیار کوچک و قابل اغماض است و بنابراین امپدانس داخلی Z<sub>i</sub> تقریباً برابر مقاومت اولیهٔ بدن R<sub>i</sub> است.</li>\n  <li>یادآوری: در نشانهٔ اختصاری Z<sub>i</sub>، حرف i اولین حرف کلمهٔ <strong>Internal</strong> («داخلی») است؛ در حالی که در نشانهٔ اختصاری R<sub>i</sub>، حرف i اولین حرف کلمهٔ <strong>Initial</strong> («اولیه») است.</li>\n  <li>مانند Z<sub>i</sub>، مقدار R<sub>i</sub> در درجهٔ اول به مسیر جریان در بدن و در درجهٔ دوم (به نسبت کمتری) به سطح کنتاکت‌های تماس بستگی دارد.</li>\n</ul>\n\n<h3>۵۱۵ — مقادیر آماری امپدانس کل بدن انسان (Z<sub>T</sub>)</h3>\n<div class=\"note\">\n  <strong>یادآوری — رتبهٔ صدک (Percentile Rank):</strong> مفهومی آماری است. مثلاً اگر در یک گروه آماری، X٪ نفرات مقاومت کل بدنشان در ولتاژ تماس معین از Y اهم تجاوز نکند، «رتبهٔ صدک X٪» را «Y اهم» نامند.\n</div>\n<ul>\n  <li>در جدول ۵-۱، مقاومت کل بدن افراد زنده برای مسیر جریان <strong>دست به دست یا پا</strong> و برای کنتاکت‌هایی با سطح بزرگ (<strong>۵۰ تا ۱۰۰ میلی‌متر مربع</strong>) در <strong>شرایط خشک</strong> نشان داده شده است.</li>\n  <li>برای ولتاژهای تا ۵۰ ولت، اگر کنتاکت‌ها با آب معمولی تر شوند، مقاومت به مقدار <strong>۱۰٪ تا ۲۵٪ کمتر</strong> از حالت خشک خواهد بود؛ و اگر به جای آب از <strong>مایعات هادی</strong> استفاده شود، مقادیر ممکن است به <strong>نصف</strong> حالت خشک برسد.</li>\n  <li>برای ولتاژهای بیش از حدود <strong>۱۵۰ ولت</strong>، اثر رطوبت و سطح کنتاکت‌های تماس بر مقاومت کل بدن Z<sub>T</sub> کم است.</li>\n  <li>اندازه‌گیری‌ها بر روی <strong>زن و مرد بالغ</strong> انجام شده است.</li>\n  <li>گسترهٔ امپدانس کل بدن: شکل ۵۱۵-۱ برای ولتاژهای تماس تا <strong>۷۰۰ ولت</strong> و شکل ۵۱۵-۲ برای ولتاژهای تماس تا <strong>۵۰۰۰ ولت</strong>.</li>\n</ul>\n\n<table>\n  <caption>جدول ۵-۱ — مقادیر امپدانس کل بدن انسان Z<sub>T</sub> بر حسب اهم (ص ۱۹۳)</caption>\n  <thead>\n    <tr>\n      <th>ولتاژ تماس (V)</th>\n      <th>صدک ۵٪</th>\n      <th>صدک ۵۰٪</th>\n      <th>صدک ۹۵٪</th>\n    </tr>\n  </thead>\n  <tbody>\n    <tr><td>۲۵</td><td>۱۷۵۰</td><td>۳۲۵۰</td><td>۶۱۰۰</td></tr>\n    <tr><td>۵۰</td><td>۱۴۵۰</td><td>۲۶۲۵</td><td>۴۳۷۵</td></tr>\n    <tr><td>۷۵</td><td>۱۲۵۰</td><td>۲۲۰۰</td><td>۳۵۰۰</td></tr>\n    <tr><td>۱۰۰</td><td>۱۲۰۰</td><td>۱۸۷۵</td><td>۳۲۰۰</td></tr>\n    <tr><td>۱۲۵</td><td>۱۲۰۰</td><td>۱۸۷۵</td><td>۳۲۰۰</td></tr>\n    <tr><td>۲۲۰</td><td>۱۰۰۰</td><td>۱۳۵۰</td><td>۲۱۲۵</td></tr>\n    <tr><td>۷۰۰</td><td>۷۵۰</td><td>۱۱۰۰</td><td>۱۵۵۰</td></tr>\n    <tr><td>۱۰۰۰</td><td>۷۰۰</td><td>۱۰۵۰</td><td>۱۵۰۰</td></tr>\n    <tr><td>مقدار حد (مجاز)</td><td>۶۵۰</td><td>۷۵۰</td><td>۸۵۰</td></tr>\n  </tbody>\n</table>\n<p class=\"page-ref\">توضیح کتاب: در تاریخ تهیهٔ استاندارد IEC 479-1 و با در نظر گرفتن مجموعهٔ اطلاعات ملل شرکت‌کننده در تهیهٔ آن، تا جایی که مربوط به امپدانس کل بدن Z<sub>T</sub> می‌شود، مقادیر داده‌شده در جدول ۵-۱ و شکل‌های ۵۱۵-۱ و ۵۱۵-۲ مطمئن‌ترین اطلاعات در این مورد بوده است.</p>\n\n<figure>\n<svg viewBox=\"0 0 660 400\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" aria-label=\"شکل ۵۱۵-۱ امپدانس کل بدن تا ۷۰۰ ولت\">\n  <style>\n    .ax{stroke:#1c2733;stroke-width:2;fill:none}\n    .gr{stroke:#d8e0e8;stroke-width:1}\n    .c5{stroke:#0b6e4f;stroke-width:2.8;fill:none}\n    .c50{stroke:#0f4c81;stroke-width:2.8;fill:none}\n    .c95{stroke:#b03030;stroke-width:2.8;fill:none}\n    .tk{font:12px Tahoma,sans-serif;fill:#1c2733}\n    .lb{font:12px Tahoma,sans-serif;fill:#1c2733}\n    .cl{font:13px Tahoma,sans-serif;font-weight:bold}\n  </style>\n  <!-- grid horizontal at 1000..6000 -->\n  <line class=\"gr\" x1=\"60\" y1=\"303.6\" x2=\"420\" y2=\"303.6\"/>\n  <line class=\"gr\" x1=\"60\" y1=\"250.9\" x2=\"420\" y2=\"250.9\"/>\n  <line class=\"gr\" x1=\"60\" y1=\"198.2\" x2=\"420\" y2=\"198.2\"/>\n  <line class=\"gr\" x1=\"60\" y1=\"145.5\" x2=\"420\" y2=\"145.5\"/>\n  <line class=\"gr\" x1=\"60\" y1=\"92.7\" x2=\"420\" y2=\"92.7\"/>\n  <line class=\"gr\" x1=\"60\" y1=\"40\" x2=\"420\" y2=\"40\"/>\n  <!-- axes -->\n  <line class=\"ax\" x1=\"60\" y1=\"30\" x2=\"60\" y2=\"340\"/>\n  <line class=\"ax\" x1=\"60\" y1=\"340\" x2=\"430\" y2=\"340\"/>\n  <!-- y ticks -->\n  <text class=\"tk\" x=\"48\" y=\"308\" text-anchor=\"end\">۱۰۰۰</text>\n  <text class=\"tk\" x=\"48\" y=\"255\" text-anchor=\"end\">۲۰۰۰</text>\n  <text class=\"tk\" x=\"48\" y=\"202\" text-anchor=\"end\">۳۰۰۰</text>\n  <text class=\"tk\" x=\"48\" y=\"150\" text-anchor=\"end\">۴۰۰۰</text>\n  <text class=\"tk\" x=\"48\" y=\"97\" text-anchor=\"end\">۵۰۰۰</text>\n  <text class=\"tk\" x=\"48\" y=\"45\" text-anchor=\"end\">۶۰۰۰</text>\n  <!-- x ticks -->\n  <line class=\"gr\" x1=\"60\" y1=\"334\" x2=\"60\" y2=\"346\"/>\n  <text class=\"tk\" x=\"60\" y=\"362\" text-anchor=\"middle\">۲۵</text>\n  <text class=\"tk\" x=\"135\" y=\"362\" text-anchor=\"middle\">۵۰</text>\n  <text class=\"tk\" x=\"211\" y=\"362\" text-anchor=\"middle\">۱۰۰</text>\n  <text class=\"tk\" x=\"274\" y=\"362\" text-anchor=\"middle\">۲۲۰</text>\n  <text class=\"tk\" x=\"356\" y=\"362\" text-anchor=\"middle\">۷۰۰</text>\n  <!-- 95% -->\n  <polyline class=\"c95\" points=\"60,35 135,126 184,172 211,188 234,188 274,244 356,275\"/>\n  <!-- 50% -->\n  <polyline class=\"c50\" points=\"60,185 135,218 184,240 211,258 234,258 274,285 356,298\"/>\n  <!-- 5% -->\n  <polyline class=\"c5\" points=\"60,264 135,280 184,290 211,293 234,293 274,304 356,317\"/>\n  <text class=\"cl\" x=\"372\" y=\"80\" fill=\"#b03030\">۹۵٪</text>\n  <text class=\"cl\" x=\"372\" y=\"222\" fill=\"#0f4c81\">۵۰٪</text>\n  <text class=\"cl\" x=\"372\" y=\"292\" fill=\"#0b6e4f\">۵٪</text>\n  <text class=\"lb\" x=\"45\" y=\"384\" text-anchor=\"end\">ولتاژ تماس (V)</text>\n  <text class=\"lb\" x=\"470\" y=\"110\">امپدانس کل بدن (Ώ)</text>\n  <text class=\"lb\" x=\"470\" y=\"132\">Z<tspan baseline-shift=\"sub\" font-size=\"10\">T</tspan></text>\n</svg>\n<figcaption>شکل ۵۱۵-۱ — مقادیر آماری امپدانس کل بدن انسان زنده برای مسیر جریان دست به دست یا پا، تا ۷۰۰ ولت (ص ۱۹۳؛ نمودار شماتیک از روی جدول ۵-۱)</figcaption>\n</figure>\n\n<div class=\"note\">\n  <strong>شکل ۵۱۵-۲ (ص ۱۹۴):</strong> همان سه منحنی صدک (۵٪، ۵۰٪، ۹۵٪) برای ولتاژهای تماس تا <strong>۵۰۰۰ ولت</strong>؛ روند کلی: با افزایش ولتاژ، امپدانس کل بدن کاهش می‌یابد و منحنی‌ها به هم نزدیک‌تر می‌شوند.\n</div>\n<div class=\"note\">\n  <strong>نکتهٔ کاربردی:</strong> مقدار مقاومت اولیهٔ بدن انسان (R<sub>i</sub>) برای مسیر جریان دست به دست یا پا را می‌توان برای صدک <strong>۵٪</strong> برابر <strong>۵۰۰ اهم</strong> انتخاب کرد (ص ۱۹۴).\n</div>\n\n<!-- ===================== 52 ===================== -->\n<h2 id=\"s52\">۵۲ — آثار عبور جریان متناوب ۱۵ تا ۱۰۰ هرتز از بدن انسان</h2>\n\n<h3>۵۲۰ — کلیات (ص ۱۹۴)</h3>\n<ul>\n  <li>در این بخش دربارهٔ آثار جریان برق متناوب با فرکانس <strong>۱۵ تا ۱۰۰ هرتز</strong> بحث می‌شود.</li>\n  <li>یادآوری می‌شود که اطلاعات اصلی مورد استفاده در این بخش بر اساس یافته‌ها در <strong>جریان متناوب صنعتی ۵۰ تا ۶۰ هرتز</strong> است؛ اما آثار آن‌ها در محدودهٔ فرکانس‌های گفته‌شده هم قابل استفاده فرض می‌شود، با این توضیح که مقادیر آستانه‌ای آثار برق در <strong>هر دو انتهای پهنهٔ فرکانس‌ها شدیدتر</strong> است.</li>\n  <li>شدت جریان‌های تعیین‌شده در اینجا بر حسب <strong>مقدار مؤثر</strong> است، مگر اینکه به نحوی دیگر مشخص شده باشد.</li>\n</ul>\n\n<h3>۵۲۱ — شدت جریان آستانهٔ درک (threshold of perception) (ص ۱۹۴)</h3>\n<p>حداقل شدت جریانی که نوعی احساس در بدن انسان ایجاد کند، به چند عامل بستگی دارد:</p>\n<ol>\n  <li>سطحی از بدن که با الکترود در تماس است؛</li>\n  <li>وضعیت محل تماس: خشک، تر، فشار، دما؛</li>\n  <li>مشخصه‌های فیزیولوژیک فردی.</li>\n</ol>\n\n<h4>خلاصهٔ آستانه‌های اثر جریان متناوب (صفحات ۱۹۵ تا ۱۹۸)</h4>\n<p>در ادامهٔ این بخش، کتاب سه آستانهٔ اصلی و منحنی‌های جریان / زمان را بررسی می‌کند:</p>\n<table>\n  <caption>آستانه‌های اصلی اثر جریان متناوب (بخش ۵۲، ص ۱۹۵ تا ۱۹۸)</caption>\n  <thead><tr><th>آستانه</th><th class=\"r\">مفهوم و نکتهٔ اصلی</th></tr></thead>\n  <tbody>\n    <tr><td>آستانهٔ درک</td><td class=\"r\">حداقل جریانی که احساس ایجاد می‌کند؛ کمترین آستانه؛ به سطح و وضعیت تماس و فرد بستگی دارد.</td></tr>\n    <tr><td>آستانهٔ رهایی</td><td class=\"r\">حداکثر جریانی که شخص می‌تواند با آن تماس را قطع کند و خود را رها سازد؛ در جریان متناوب ۵۰/۶۰ هرتز در حدود چند میلی‌آمپر (حدود ۱۰ میلی‌آمپر) است.</td></tr>\n    <tr><td>آستانهٔ فیبریلاسیون بطنی</td><td class=\"r\">آستانهٔ خطرناک و کشنده؛ به مسیر جریان و مدت برقراری بستگی دارد؛ به صورت منحنی‌های جریان / زمان ارائه شده است.</td></tr>\n  </tbody>\n</table>\n<ul>\n  <li>خطر برق‌زدگی با <strong>شدت جریان</strong> و <strong>مدت برقراری</strong> آن افزایش می‌یابد.</li>\n  <li>در مدت‌های طولانی، آستانهٔ فیبریلاسیون بطنی تقریباً به مقدار ثابتی می‌رسد (در متناوب ۵۰/۶۰ هرتز در حدود چند ده میلی‌آمپر) و در مدت‌های کوتاه، با کاهش زمان برقراری، آستانه بالا می‌رود.</li>\n  <li>منحنی‌های جریان / زمان (شکل‌های صفحات ۱۹۵ تا ۱۹۸) برای جدا کردن پهنه‌های خطرناک از بی‌خطر به کار می‌روند، ولی — چنان‌که در ۵۰۱-۱ گفته شد — برای پیشگیری عملی از برق‌زدگی قابل استفاده نیستند.</li>\n</ul>\n<p>در پایان بند ۵۲۱ فرض می‌شود که انتخاب <strong>۰٫۵ میلی‌آمپر</strong> برای مقدار آستانهٔ درک مناسب است (ص ۱۹۵).</p>\n\n<h3>۵۲۲ — شدت جریان آستانهٔ رهایی (threshold of let-go) (ص ۱۹۵)</h3>\n<p>حداکثر شدت جریانی که فردی که الکترودی را در دست دارد قادر است آن را رها کند، به چند عامل بستگی دارد:</p>\n<ol>\n  <li>سطحی از بدن که با الکترود در تماس است؛</li>\n  <li>شکل و اندازهٔ الکترود؛</li>\n  <li>مشخصه‌های فیزیولوژیکی فردی.</li>\n</ol>\n<p>فرض می‌شود که انتخاب <strong>۱۰ میلی‌آمپر</strong> برای این مقدار مناسب است.</p>\n\n<h3>۵۲۳ — شدت جریان آستانهٔ فیبریلاسیون بطنی (threshold of ventricular fibrillation) (ص ۱۹۵)</h3>\n<p>علت اصلی مرگ در اثر برق‌گرفتگی، فیبریلاسیون بطنی (ventricular fibrillation) به حساب می‌آید. شدت جریان آستانهٔ فیبریلاسیون بطنی به عوامل زیر بستگی دارد:</p>\n<ol>\n  <li>کالبد انسان؛</li>\n  <li>سلامت و وضعیت کار قلب؛</li>\n  <li>مدت زمان عبور جریان؛</li>\n  <li>مسیر عبور جریان در بدن؛</li>\n  <li>نوع جریان (متناوب و فرکانس آن — مستقیم و تموج آن).</li>\n</ol>\n<ul>\n  <li>در مورد جریان متناوب ۵۰ تا ۶۰ هرتز، اگر مدت عبور جریان از یک پریود کار قلب طولانی‌تر شود، آستانهٔ فیبریلاسیون بطنی به مقدار محسوسی نزول می‌کند (وضعیت وخیم‌تر می‌شود).</li>\n  <li>برای برق‌گرفتگی با زمان طولانی‌تر از ۰٫۱ ثانیه، فیبریلاسیون ممکن است برای جریان‌هایی با شدت بیش از ۵۰۰ میلی‌آمپر اتفاق افتد؛ و برای جریان‌هایی با شدت چند آمپر، احتمال وقوع فیبریلاسیون فقط هنگامی اتفاق می‌افتد که برق‌گرفتگی در دورهٔ آسیب‌پذیر بطنی باشد (شکل‌های ۵-۲۵-۲ و ۵-۲۵-۳). در این‌گونه برق‌گرفتگی شدید با زمانی طولانی‌تر از یک دورهٔ کار قلب، ممکن است ایست قلبی قابل برگشت رخ دهد.</li>\n  <li>منحنی حد پایین احتمال فیبریلاسیون (بر پایهٔ آزمایش روی حیوانات و انطباق بر انسان):\n    <ul>\n      <li>برای شدت‌های زیاد و زمان‌های کوتاه: بین <strong>۱۰ تا ۱۰۰ میلی‌ثانیه</strong> و بین <strong>۴۰۰ تا ۵۰۰ میلی‌آمپر</strong>، خطی شیب‌دار (تقریباً قائم)؛</li>\n      <li>برای شدت‌های کم و زمان‌های طولانی: بین <strong>۱ تا بیش از ۳ ثانیه</strong> و بین <strong>۵۰ تا ۴۰ میلی‌آمپر</strong>، خطی شیب‌دار (تقریباً قائم)؛</li>\n      <li>دو حد بالا و پایین با یک منحنی صاف بر اساس نتایج تجربی به دست آمده، به هم وصل شده است (ص ۱۹۶).</li>\n    </ul>\n  </li>\n</ul>\n\n<h3>۵۲۴ — آثار دیگر جریان (ص ۱۹۶)</h3>\n<p>درست است که علت اصلی مرگ در اثر برق‌گرفتگی، فیبریلاسیون بطنی است، اما شواهدی وجود دارد که در برخی موارد مرگ ممکن است به علت خفگی یا ایست قلبی نیز بروز کند. آثار پاتوفیزیولوژیک زیر نیز ممکن است بروز کند:</p>\n<ol>\n  <li>قفل‌شدگی عضلانی؛</li>\n  <li>اشکال در تنفس؛</li>\n  <li>بالا رفتن فشار خون؛</li>\n  <li>اختلال در تشکیل و انتقال ضربان قلب شامل فیبریلاسیون دهلیزی و ایست قلبی گذرا، بدون فیبریلاسیون بطنی.</li>\n</ol>\n<p>اینگونه آثار کشنده نیستند و معمولاً قابل برگشت می‌باشند. آثار سوختگی در اثر عبور جریان ممکن است ظاهر شوند. در اثر جریان‌های با شدت چند آمپر، بروز سوختگی‌های سنگین که احتمالاً به مرگ منجر می‌شوند نیز ممکن است بروز کند.</p>\n\n<h3>۵۲۵ — شرح نواحی ایجادشده وسیلهٔ جریان‌های آستانه‌ای (ص ۱۹۶ تا ۱۹۸)</h3>\n<p>نتیجهٔ تلفیق مقادیر آستانه‌های به دست آمده در بندهای مربوط به درک، رهایی، فیبریلاسیون و دیگر اطلاعات موجود در این زمینه: شکل ۵-۲۵-۱ و جدول ۵-۲ و جدول ۵-۳.</p>\n\n<figure>\n<svg viewBox=\"0 0 680 420\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" aria-label=\"شکل ۵-۲۵-۱ پهنه‌های اثر جریان متناوب\">\n  <style>\n    .ax{stroke:#1c2733;stroke-width:2;fill:none}\n    .gr{stroke:#e3e8ee;stroke-width:1}\n    .cu{stroke:#1c2733;stroke-width:2.2;fill:none}\n    .dsh{stroke:#1c2733;stroke-width:2;fill:none;stroke-dasharray:6 5}\n    .tk{font:11px Tahoma,sans-serif;fill:#1c2733}\n    .lb{font:12px Tahoma,sans-serif;fill:#1c2733}\n    .zn{font:15px Tahoma,sans-serif;font-weight:bold;fill:#12334d}\n    .cn{font:12px Tahoma,sans-serif;fill:#7a1f5c;font-weight:bold}\n  </style>\n  <rect x=\"70\" y=\"40\" width=\"540\" height=\"310\" fill=\"#fbfcfd\" stroke=\"#1c2733\" stroke-width=\"1.5\"/>\n  <!-- grid -->\n  <line class=\"gr\" x1=\"70\" y1=\"272.5\" x2=\"610\" y2=\"272.5\"/>\n  <line class=\"gr\" x1=\"70\" y1=\"195\" x2=\"610\" y2=\"195\"/>\n  <line class=\"gr\" x1=\"70\" y1=\"117.5\" x2=\"610\" y2=\"117.5\"/>\n  <!-- curves -->\n  <line class=\"dsh\" x1=\"178\" y1=\"40\" x2=\"178\" y2=\"350\"/>\n  <polyline class=\"cu\" points=\"286,40 286,150 305,180 330,210 360,235 390,255 415,285 435,320 445,350\"/>\n  <polyline class=\"cu\" points=\"340,40 370,85 400,125 435,165 465,200 495,235 515,270 525,310 528,350\"/>\n  <polyline class=\"cu\" points=\"390,40 425,85 460,125 495,165 525,200 550,235 565,270 570,310 572,350\"/>\n  <polyline class=\"cu\" points=\"430,40 470,85 505,125 540,165 570,200 592,235 605,270 610,300\"/>\n  <polyline class=\"dsh\" points=\"350,40 400,120 440,200 465,270 470,310\"/>\n  <!-- curve labels -->\n  <text class=\"cn\" x=\"170\" y=\"34\">a</text>\n  <text class=\"cn\" x=\"280\" y=\"34\">b</text>\n  <text class=\"cn\" x=\"326\" y=\"34\">c1</text>\n  <text class=\"cn\" x=\"378\" y=\"34\">c2</text>\n  <text class=\"cn\" x=\"420\" y=\"34\">c3</text>\n  <text class=\"cn\" x=\"476\" y=\"338\">Lc</text>\n  <!-- zones -->\n  <text class=\"zn\" x=\"124\" y=\"205\" text-anchor=\"middle\">AC-1</text>\n  <text class=\"zn\" x=\"232\" y=\"205\" text-anchor=\"middle\">AC-2</text>\n  <text class=\"zn\" x=\"345\" y=\"310\">AC-3</text>\n  <text class=\"zn\" x=\"520\" y=\"28\">AC-4</text>\n  <text class=\"lb\" x=\"524\" y=\"72\">AC-4-1</text>\n  <text class=\"lb\" x=\"546\" y=\"106\">AC-4-2</text>\n  <text class=\"lb\" x=\"566\" y=\"142\">AC-4-3</text>\n  <!-- ticks x -->\n  <text class=\"tk\" x=\"70\" y=\"366\" text-anchor=\"middle\">۰٫۱</text>\n  <text class=\"tk\" x=\"145\" y=\"366\" text-anchor=\"middle\">۰٫۵</text>\n  <text class=\"tk\" x=\"178\" y=\"366\" text-anchor=\"middle\">۱</text>\n  <text class=\"tk\" x=\"210\" y=\"366\" text-anchor=\"middle\">۲</text>\n  <text class=\"tk\" x=\"253\" y=\"366\" text-anchor=\"middle\">۵</text>\n  <text class=\"tk\" x=\"286\" y=\"366\" text-anchor=\"middle\">۱۰</text>\n  <text class=\"tk\" x=\"361\" y=\"366\" text-anchor=\"middle\">۵۰</text>\n  <text class=\"tk\" x=\"394\" y=\"366\" text-anchor=\"middle\">۱۰۰</text>\n  <text class=\"tk\" x=\"469\" y=\"366\" text-anchor=\"middle\">۵۰۰</text>\n  <text class=\"tk\" x=\"502\" y=\"366\" text-anchor=\"middle\">۱۰۰۰</text>\n  <text class=\"tk\" x=\"610\" y=\"366\" text-anchor=\"middle\">۱۰۰۰۰</text>\n  <!-- ticks y -->\n  <text class=\"tk\" x=\"62\" y=\"354\" text-anchor=\"end\">۱</text>\n  <text class=\"tk\" x=\"62\" y=\"277\" text-anchor=\"end\">۱۰</text>\n  <text class=\"tk\" x=\"62\" y=\"199\" text-anchor=\"end\">۱۰۰</text>\n  <text class=\"tk\" x=\"62\" y=\"122\" text-anchor=\"end\">۱۰۰۰</text>\n  <text class=\"tk\" x=\"62\" y=\"44\" text-anchor=\"end\">۱۰۰۰۰</text>\n  <text class=\"lb\" x=\"340\" y=\"394\" text-anchor=\"middle\">شدت جریان عبوری از بدن I<tspan baseline-shift=\"sub\" font-size=\"9\">B</tspan> (میلی‌آمپر)</text>\n  <text class=\"lb\" x=\"20\" y=\"200\" text-anchor=\"middle\" transform=\"rotate(-90 20 200)\">مدت زمان برقراری جریان t (میلی‌ثانیه)</text>\n  <text class=\"lb\" x=\"500\" y=\"414\" text-anchor=\"middle\" style=\"fill:#5b6b7c\">(نمودار شماتیک)</text>\n</svg>\n<figcaption>شکل ۵-۲۵-۱ — پهنه‌بندی نوع اثر جریان متناوب روی انسان نسبت به زمان (۱۵ تا ۱۰۰ هرتز) (ص ۱۹۷)</figcaption>\n</figure>\n\n<table>\n  <caption>جدول ۵-۲ — آثار پاتوفیزیولوژیک جریان متناوب (ص ۱۹۷)</caption>\n  <thead><tr><th>منطقه</th><th class=\"r\">اثر فیزیولوژیک</th></tr></thead>\n  <tbody>\n    <tr><td>AC-1</td><td class=\"r\">معمولاً هیچ‌گونه واکنشی به جز احساس جزئی وجود ندارد.</td></tr>\n    <tr><td>AC-2</td><td class=\"r\">معمولاً هیچ‌گونه واکنش فیزیولوژیک زیان‌آور وجود ندارد.</td></tr>\n    <tr><td>AC-3</td><td class=\"r\">معمولاً انتظار نمی‌رود آسیبی به اندام‌ها وارد شود. ممکن است انقباض عضلانی و اشکال در تنفس بروز کند. معمولاً قابل برگشت است و با افزایش شدت جریان و طولانی‌شدن زمان، شدیدتر می‌شود.</td></tr>\n    <tr><td>AC-4</td><td class=\"r\">علاوه بر آثار منطقهٔ ۳، احتمال بروز فیبریلاسیون بطنی وجود دارد (از منحنی c1 به بعد)؛ افزایش احتمال فیبریلاسیون تا ۵٪ (منحنی c2) و بیش از ۵۰٪ (منحنی c3). با زیاد شدن شدت جریان و طولانی‌شدن زمان، ممکن است آثار پاتوفیزیولوژیک دیگر مانند انقباض شدید قلب، ایست تنفس و سوختگی‌های شدید ظاهر شوند.</td></tr>\n  </tbody>\n</table>\n<div class=\"note\">در عمل، مقادیر به دست آمده از منحنی <strong>Lc</strong> برای زمان رشد جریان، که محافظه‌کارانه‌تر از منحنی c1 (۵٪) است، برای قطع خودکار مدارها انتخاب می‌شود.</div>\n\n<figure>\n<svg viewBox=\"0 0 640 240\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" aria-label=\"شکل ۵-۲۵-۲ دوره آسیب‌پذیر بطنی در یک پریود کار قلب\">\n  <style>\n    .w{stroke:#1c2733;stroke-width:2;fill:none}\n    .t{font:12px Tahoma,sans-serif;fill:#1c2733}\n    .b{font:13px Tahoma,sans-serif;fill:#12334d;font-weight:bold}\n  </style>\n  <line class=\"w\" x1=\"70\" y1=\"150\" x2=\"570\" y2=\"150\"/>\n  <!-- P -->\n  <path class=\"w\" d=\"M100 150 C115 150 120 120 140 120 C160 120 165 150 180 150\"/>\n  <!-- QRS -->\n  <path class=\"w\" d=\"M200 150 L215 160 L235 60 L252 175 L268 150\"/>\n  <!-- T -->\n  <path class=\"w\" d=\"M300 150 C330 150 350 95 385 105 C415 113 420 150 450 150\"/>\n  <text class=\"b\" x=\"128\" y=\"112\">P</text>\n  <text class=\"b\" x=\"205\" y=\"180\">Q</text>\n  <text class=\"b\" x=\"230\" y=\"50\">R</text>\n  <text class=\"b\" x=\"255\" y=\"180\">S</text>\n  <text class=\"b\" x=\"378\" y=\"90\">T</text>\n  <!-- markings -->\n  <line x1=\"70\" y1=\"40\" x2=\"70\" y2=\"205\" stroke=\"#5b6b7c\" stroke-dasharray=\"4 4\"/>\n  <line x1=\"570\" y1=\"40\" x2=\"570\" y2=\"205\" stroke=\"#5b6b7c\" stroke-dasharray=\"4 4\"/>\n  <text class=\"t\" x=\"320\" y=\"30\" text-anchor=\"middle\">یک پریود کار قلب</text>\n  <text class=\"t\" x=\"420\" y=\"208\" text-anchor=\"middle\">دورهٔ آسیب‌پذیر بطنی (vulnerable period)</text>\n  <path class=\"w\" d=\"M440 180 L465 196 L490 180\"/>\n  <text class=\"t\" x=\"45\" y=\"65\" text-anchor=\"end\">شروع دورهٔ آسیب‌پذیر</text>\n</svg>\n<figcaption>شکل ۵-۲۵-۲ — دورهٔ آسیب‌پذیر بطنی در یک پریود کار قلب؛ بدون وارد شدن به جزئیات، فیبریلاسیون ممکن است هنگامی اتفاق افتد که جریان برق در دورهٔ کوتاهی از آرامش قلب شروع شود (ص ۱۹۸)</figcaption>\n</figure>\n<p class=\"page-ref\">شکل ۵-۲۵-۳ (ص ۱۹۸): یک کاردیوگرام طبیعی با شروع عبور برق در «دورهٔ آسیب‌پذیر» و تغییرات فشار خون (۴۰ تا ۱۲۰ میلی‌متر جیوه)؛ از لحظهٔ برقراری جریان، کاردیوگرام کاملاً از حالت طبیعی خارج می‌شود و نتیجهٔ آن افت فشار خون و مرگ است (ص ۱۹۹).</p>\n\n<h3>۵۲۶ — استفاده از ولتاژهایی که از ۵۰ ولت تجاوز نمی‌کنند (ص ۱۹۹)</h3>\n<ul>\n  <li>تجربهٔ بسیاری از کشورهایی که در تهیهٔ گزارش مربوط به برق‌گرفتگی IEC شرکت داشته‌اند نشان می‌دهد که در شرایط عادی، ولتاژ ۵۰ ولت صدمه‌ای به انسان نمی‌زند (تأسیسات استخر و معدن «عادی» به شمار نمی‌روند).</li>\n  <li>برق‌گرفتگی با ۵۰ ولت متناوب، با کمتر یا هیچ صدمه‌ای به انسان وارد نمی‌کند.</li>\n</ul>\n\n<h3>۵۲۷ — ضریب جریان قلب (ص ۱۹۹)</h3>\n<p>ضریب جریان قلب (F) عددی است که با استفاده از آن و با در دست داشتن شدت جریان «دست چپ به هر دو پا» (I<sub>ref</sub>)، که به عنوان مسیر اساسی یا پایه انتخاب می‌شود، می‌توان جریان مربوط به اجزای دیگر بدن (I<sub>n</sub>) را که دارای خطری مشابه از نظر فیبریلاسیون بطنی می‌باشند محاسبه نمود:</p>\n<div class=\"formula\">I<sub>n</sub> = I<sub>ref</sub> / F</div>\n<table>\n  <caption>جدول ۵-۳ — ضریب جریان قلب برای مسیرهای مختلف (ص ۱۹۹)</caption>\n  <thead><tr><th class=\"r\">مسیر جریان</th><th>ضریب جریان قلب F</th></tr></thead>\n  <tbody>\n    <tr><td class=\"r\">دست چپ ← پای چپ یا پای راست یا هر دو پا</td><td>۱٫۰</td></tr>\n    <tr><td class=\"r\">هر دو دست ← هر دو پا</td><td>۱٫۰</td></tr>\n    <tr><td class=\"r\">دست چپ ← دست راست</td><td>۰٫۴</td></tr>\n    <tr><td class=\"r\">دست راست ← پای چپ یا پای راست یا هر دو پا</td><td>۰٫۸</td></tr>\n    <tr><td class=\"r\">پشت ← دست راست</td><td>۰٫۳</td></tr>\n    <tr><td class=\"r\">پشت ← دست چپ</td><td>۰٫۷</td></tr>\n    <tr><td class=\"r\">سینه ← دست راست</td><td>۱٫۳</td></tr>\n    <tr><td class=\"r\">سینه ← دست چپ</td><td>۱٫۵</td></tr>\n    <tr><td class=\"r\">نشیمنگاه ← دست چپ یا دست راست یا هر دو دست</td><td>۰٫۷</td></tr>\n  </tbody>\n</table>\n<div class=\"note\"><strong>مثال کتاب:</strong> جریانی با شدت ۲۰۰ میلی‌آمپر بین دو دست، دارای همان اثری است که جریانی با شدت ۸۰ میلی‌آمپر بین دست چپ و هر دو پا دارد (۲۰۰ × ۰٫۴ = ۸۰).</div>\n\n<!-- ===================== 53 ===================== -->\n<h2 id=\"s53\">۵۳ — آثار عبور جریان مستقیم از بدن انسان</h2>\n<h3>۵۳۰-۱ — کلیات (ص ۲۰۰)</h3>\n<ul>\n  <li>طبق آمار جمع‌آوری‌شده به وسیلهٔ IEC، اتفاقات ناگوار در هنگام استفاده از جریان مستقیم بسیار کمتر از دفعاتی است که در مقایسه با جریان متناوب انتظار می‌رود؛ و در این میان اتفاقات منجر به فوت فقط در شرایط بسیار نامساعد (مانند معادن) پیش می‌آید.</li>\n  <li>علت اصلی این است که «رهایی» از تجهیزات جریان مستقیم آسان‌تر از تجهیزات جریان متناوب است، و برای برق‌گرفتگی به مدتی طولانی‌تر از یک دورهٔ کار قلب، آستانهٔ فیبریلاسیون بطنی در جریان مستقیم بالاتر از نظیر جریان متناوب آن باقی می‌ماند.</li>\n  <li>تفاوت اصلی بین جریان متناوب و مستقیم در این است که عمل محرک جریان — مانند تحریک اعصاب و عضلات، القای فیبریلاسیون بطنی و دهلیزی و ایست قلبی — بستگی به تغییرات شدت جریان دارد (مخصوصاً هنگام قطع و وصل جریان). برای ایجاد تحریکی معادل تحریک ایجادشده به وسیلهٔ یک جریان متناوب، شدت جریان مستقیم باید <strong>۲ تا ۴ برابر</strong> جریان متناوب باشد.</li>\n  <li>مقادیر انتخاب‌شده در این بخش به قدری محافظه‌کارانه است که جریان‌های مستقیم با تموج <strong>۱ تا ۱۵٪</strong> را نیز می‌پوشاند.</li>\n</ul>\n\n<h4>مفاهیم اضافی در جریان مستقیم (بند ۵۳۰-۱، ص ۲۰۰)</h4>\n<ol>\n  <li><strong>ضریب تعدیل (k) جریان مستقیم به جریان متناوب:</strong> نسبت شدت جریان مستقیم به جریان مؤثر متناوبی است که احتمال القای فیبریلاسیون بطنی آن برابر شدت جریان مستقیم باشد. برای مثال، برای زمان برق‌گرفتگی طولانی‌تر از یک دورهٔ کار قلب، ضریب تعدیل k به صورت تقریبی برابر است با:\n    <div class=\"formula\">k = I<sub>dc-fibrillation</sub> / I<sub>ac-fibrillation(RMS)</sub> = ۳۰۰ mA / ۸۰ mA = ۳٫۷۵</div>\n  </li>\n  <li><strong>جریان طولی:</strong> جریانی که در جهت طولی بدن عبور می‌کند، مانند دست و پاها.</li>\n  <li><strong>جریان عرضی:</strong> جریانی که در جهت عرضی بدن عبور می‌کند، مانند دست به دست.</li>\n  <li><strong>جریان بالارو:</strong> جریان مستقیم عبوری از بدن، در حالی که پاها به قطب مثبت وصل باشند.</li>\n  <li><strong>جریان پایین‌رو:</strong> جریان مستقیم عبوری از بدن، در حالی که پاها به قطب منفی وصل باشند.</li>\n</ol>\n\n<h3>۵۳۱ — شدت جریان (مستقیم) آستانهٔ درک (ص ۲۰۰ و ۲۰۱)</h3>\n<p>حداقل شدت جریانی که نوعی احساس در بدن انسان ایجاد کند، به چند عامل بستگی دارد:</p>\n<ol>\n  <li>سطحی از بدن که با الکترود در تماس است؛</li>\n  <li>وضعیت محل تماس: خشک، تر، فشار، دما؛</li>\n  <li>مدت زمان برقراری جریان؛</li>\n  <li>مشخصه‌های فیزیولوژیکی فردی.</li>\n</ol>\n<ul>\n  <li>برخلاف جریان متناوب، جریان‌هایی در حد آستانهٔ احساس، جز در هنگام وصل و قطع، احساس نمی‌شوند یا در زمان جاری بودن، حس دیگری را برنمی‌انگیزند.</li>\n  <li>در شرایط مشابه جریان متناوب، حد آستانهٔ احساس حدود <strong>۲ میلی‌آمپر</strong> تعیین گردید.</li>\n</ul>\n\n<h3>۵۳۲ — شدت جریان (مستقیم) آستانهٔ رهایی (ص ۲۰۱)</h3>\n<ul>\n  <li>برای جریان‌های مستقیم با شدت کمتر از <strong>۳۰۰ میلی‌آمپر</strong>، آستانهٔ رهایی قابل تشخیص نیست؛ تنها در هنگام وصل و قطع جریان، احساس درد و احساس شبیه به رگ‌به‌رگ شدن در عضلات وجود دارد.</li>\n  <li>در جریان‌هایی که شدت آن‌ها بیش از ۳۰۰ میلی‌آمپر باشد، رهایی غیرممکن است و یا فقط پس از سپری شدن چند ثانیه یا چند دقیقه از برق‌گرفتگی ممکن می‌شود.</li>\n</ul>\n\n<h3>۵۳۳ — جریان (مستقیم) آستانهٔ فیبریلاسیون بطنی (ص ۲۰۱)</h3>\n<p>مانند جریان متناوب، در جریان مستقیم نیز آستانهٔ فیبریلاسیون بطنی به مشخصه‌های الکتریکی و فردی بستگی دارد. از آزمایش‌های به عمل آمده بر روی حیوانات و گزارش‌های رسیده از برق‌گرفتگی‌ها چنین نتیجه‌گیری شده است که:</p>\n<ul>\n  <li>آستانهٔ فیبریلاسیون در مورد جریان <strong>پایین‌رو ۲ برابر</strong> جریان بالارو می‌باشد.</li>\n  <li>احتمال بروز فیبریلاسیون بطنی برای مسیر <strong>دست به دست وجود ندارد</strong>.</li>\n  <li>در مورد برق‌گرفتگی‌هایی که مدت آن‌ها بیش از یک پریود کار قلب می‌باشد، آستانهٔ فیبریلاسیون بطنی در جریان مستقیم <strong>چند برابر</strong> جریان متناوب است؛ اما برای مدت زمان‌هایی کوتاه‌تر از <strong>۲۰۰ میلی‌ثانیه</strong>، آستانهٔ فیبریلاسیون بطنی در جریان مستقیم تقریباً برابر جریان مؤثر متناوب است.</li>\n  <li>مشابه منحنی منطقه‌بندی زمان / جریان برای جریان متناوب، یک منحنی رسم گردید که منطقه‌ای را که در آن وقوع فیبریلاسیون ممکن است از منطقهٔ دیگری که دارای خواص کم‌خطر وجود دارد، جدا می‌کند (شکل ۵-۳۴-۱ و جدول ۵-۴).</li>\n  <li>منحنی منطقه‌بندی جریان مستقیم برای جریان طولی <strong>بالارو</strong> کشیده شده است. در مورد جریان طولی <strong>پایین‌رو</strong>، منحنی را باید با ضریب ۲ به سمت جریان‌های بالاتر تغییر مکان داد.</li>\n</ul>\n\n<figure>\n<svg viewBox=\"0 0 680 420\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" aria-label=\"شکل ۵-۳۴-۱ حوزه‌بندی نوع اثر جریان مستقیم\">\n  <style>\n    .gr{stroke:#e3e8ee;stroke-width:1}\n    .cu{stroke:#1c2733;stroke-width:2.2;fill:none}\n    .dsh{stroke:#1c2733;stroke-width:2;fill:none;stroke-dasharray:6 5}\n    .tk{font:11px Tahoma,sans-serif;fill:#1c2733}\n    .lb{font:12px Tahoma,sans-serif;fill:#1c2733}\n    .zn{font:15px Tahoma,sans-serif;font-weight:bold;fill:#12334d}\n    .cn{font:12px Tahoma,sans-serif;fill:#7a1f5c;font-weight:bold}\n  </style>\n  <rect x=\"70\" y=\"40\" width=\"540\" height=\"310\" fill=\"#fbfcfd\" stroke=\"#1c2733\" stroke-width=\"1.5\"/>\n  <line class=\"gr\" x1=\"70\" y1=\"272.5\" x2=\"610\" y2=\"272.5\"/>\n  <line class=\"gr\" x1=\"70\" y1=\"195\" x2=\"610\" y2=\"195\"/>\n  <line class=\"gr\" x1=\"70\" y1=\"117.5\" x2=\"610\" y2=\"117.5\"/>\n  <line class=\"dsh\" x1=\"178\" y1=\"40\" x2=\"178\" y2=\"350\"/>\n  <polyline class=\"dsh\" points=\"330,40 360,110 400,170 450,220 480,250 492,320 495,350\"/>\n  <polyline class=\"cu\" points=\"394,40 435,95 470,140 498,190 505,235 503,290 500,350\"/>\n  <text class=\"cn\" x=\"170\" y=\"34\">a</text>\n  <text class=\"cn\" x=\"322\" y=\"34\">b</text>\n  <text class=\"cn\" x=\"388\" y=\"34\">c</text>\n  <text class=\"zn\" x=\"108\" y=\"205\">۱</text>\n  <text class=\"zn\" x=\"245\" y=\"205\">۲</text>\n  <text class=\"zn\" x=\"350\" y=\"235\">۳</text>\n  <text class=\"zn\" x=\"560\" y=\"235\">۴</text>\n  <text class=\"tk\" x=\"70\" y=\"366\" text-anchor=\"middle\">۰٫۱</text>\n  <text class=\"tk\" x=\"145\" y=\"366\" text-anchor=\"middle\">۰٫۵</text>\n  <text class=\"tk\" x=\"178\" y=\"366\" text-anchor=\"middle\">۱</text>\n  <text class=\"tk\" x=\"210\" y=\"366\" text-anchor=\"middle\">۲</text>\n  <text class=\"tk\" x=\"253\" y=\"366\" text-anchor=\"middle\">۵</text>\n  <text class=\"tk\" x=\"286\" y=\"366\" text-anchor=\"middle\">۱۰</text>\n  <text class=\"tk\" x=\"318\" y=\"366\" text-anchor=\"middle\">۲۰</text>\n  <text class=\"tk\" x=\"361\" y=\"366\" text-anchor=\"middle\">۵۰</text>\n  <text class=\"tk\" x=\"394\" y=\"366\" text-anchor=\"middle\">۱۰۰</text>\n  <text class=\"tk\" x=\"426\" y=\"366\" text-anchor=\"middle\">۲۰۰</text>\n  <text class=\"tk\" x=\"469\" y=\"366\" text-anchor=\"middle\">۵۰۰</text>\n  <text class=\"tk\" x=\"502\" y=\"366\" text-anchor=\"middle\">۱۰۰۰</text>\n  <text class=\"tk\" x=\"610\" y=\"366\" text-anchor=\"middle\">۱۰۰۰۰</text>\n  <text class=\"tk\" x=\"62\" y=\"354\" text-anchor=\"end\">۱</text>\n  <text class=\"tk\" x=\"62\" y=\"277\" text-anchor=\"end\">۱۰</text>\n  <text class=\"tk\" x=\"62\" y=\"199\" text-anchor=\"end\">۱۰۰</text>\n  <text class=\"tk\" x=\"62\" y=\"122\" text-anchor=\"end\">۱۰۰۰</text>\n  <text class=\"tk\" x=\"62\" y=\"44\" text-anchor=\"end\">۱۰۰۰۰</text>\n  <text class=\"lb\" x=\"340\" y=\"394\" text-anchor=\"middle\">شدت جریان عبوری از بدن I<tspan baseline-shift=\"sub\" font-size=\"9\">B</tspan> (میلی‌آمپر)</text>\n  <text class=\"lb\" x=\"20\" y=\"200\" text-anchor=\"middle\" transform=\"rotate(-90 20 200)\">مدت زمان برقراری جریان t (میلی‌ثانیه)</text>\n  <text class=\"lb\" x=\"500\" y=\"414\" text-anchor=\"middle\" style=\"fill:#5b6b7c\">(نمودار شماتیک)</text>\n</svg>\n<figcaption>شکل ۵-۳۴-۱ — حوزه‌بندی نوع اثر جریان مستقیم؛ مربوط به مسیر دست چپ به هر دو پا و جریان بالارو (پاها به قطب مثبت)؛ برای زمان‌های کمتر از ۵۰۰ میلی‌ثانیه، حد بین مناطق ۲ و ۳ مشخص نیست (ص ۲۰۲)</figcaption>\n</figure>\n\n<table>\n  <caption>جدول ۵-۴ — آثار پاتوفیزیولوژیک جریان مستقیم (ص ۲۰۲)</caption>\n  <thead><tr><th>منطقه</th><th class=\"r\">اثر فیزیولوژیک</th></tr></thead>\n  <tbody>\n    <tr><td>منطقهٔ ۱</td><td class=\"r\">معمولاً هیچ‌گونه واکنشی مشاهده نمی‌شود.</td></tr>\n    <tr><td>منطقهٔ ۲</td><td class=\"r\">معمولاً اثر فیزیولوژیکی زیان‌آوری وجود ندارد.</td></tr>\n    <tr><td>منطقهٔ ۳</td><td class=\"r\">معمولاً انتظار نمی‌رود آسیبی به اندام‌ها وارد شود. امکان بروز اختلال قابل برگشت در تشکیل و پخش ضربان قلب وجود دارد که با زیاد شدن جریان و طولانی شدن زمان، شدیدتر می‌شود.</td></tr>\n    <tr><td>منطقهٔ ۴</td><td class=\"r\">احتمال بروز فیبریلاسیون وجود دارد. با طولانی‌تر شدن زمان و زیادتر شدن جریان، علاوه بر آثار منطقهٔ ۳، امکان بروز آثار پاتوفیزیولوژیک دیگر مانند سوختگی‌های شدید وجود دارد.</td></tr>\n  </tbody>\n</table>\n\n<h3>۵۳۴ — آثار دیگر جریان مستقیم (ص ۲۰۱ و ۲۰۲)</h3>\n<ul>\n  <li>هنگام عبور جریان‌هایی با شدت ۳۰۰ میلی‌آمپر، احساس گرما در اندام‌های بدن ایجاد می‌شود.</li>\n  <li>شدت جریان‌هایی که بیش از ۳۰۰ میلی‌آمپر به مدت چند دقیقه ادامه یابد و با گذشت زمان رشد کند، سبب پیدایش موارد زیر می‌شود:\n    <ol>\n      <li>ضربان قلب نامنظم شود (قابل برگشت)؛</li>\n      <li>آثار عبور جریان در پوست به وجود آید؛</li>\n      <li>سوختگی بروز کند؛</li>\n      <li>دوار سر و در بعضی موارد بیهوشی بروز کند.</li>\n    </ol>\n  </li>\n  <li>در جریان‌هایی با شدت بیش از ۳۰۰ میلی‌آمپر، در اغلب موارد بیهوشی بروز خواهد کرد.</li>\n</ul>\n\n<!-- ===================== 54 ===================== -->\n<h2 id=\"s54\">۵۴ — آثار عبور جریان متناوب با فرکانس بیش از ۱۰۰ هرتز از بدن انسان</h2>\n\n<h3>۵۴۰ — کلیات (ص ۲۰۳)</h3>\n<ul>\n  <li>در سال‌های اخیر، استفاده از فرکانس‌های بالاتر از ۵۰ یا ۶۰ هرتز افزایش یافته است. برای مثال:</li>\n</ul>\n<table>\n  <caption>نمونه‌های کاربرد جریان متناوب با فرکانس بیش از ۱۰۰ هرتز (بند ۵۴۰، ص ۲۰۳)</caption>\n  <thead><tr><th>فرکانس</th><th class=\"r\">کاربرد</th></tr></thead>\n  <tbody>\n    <tr><td>۱۰۰ هرتز</td><td class=\"r\">صنایع نساجی</td></tr>\n    <tr><td>۴۰۰ هرتز</td><td class=\"r\">صنایع هوایی</td></tr>\n    <tr><td>۴۵۰ هرتز</td><td class=\"r\">ابزار کار و جوشکاری</td></tr>\n    <tr><td>۴۰۰۰ تا ۵۰۰۰ هرتز</td><td class=\"r\">الکتروتراپی</td></tr>\n    <tr><td>۲۰ کیلوهرتز تا یک مگاهرتز</td><td class=\"r\">ارسال علایم و کنترل در خطوط انتقال نیرو</td></tr>\n  </tbody>\n</table>\n<ul>\n  <li>برای اطلاع از اثر فرکانس‌های بالا، باید به استاندارد <strong>IEC 479-2</strong> مراجعه شود (اطلاعات آن چندان کامل نیست)؛ ولی در اینجا مختصری از خواص جریان‌های با فرکانس‌های ۱۰۰ هرتز تا ۱۰۰۰ هرتز مطرح می‌شود.</li>\n  <li>با زیاد شدن فرکانس، <strong>امپدانس پوست کم می‌شود</strong>؛ برای مثال، امپدانس پوست در ۵۰۰ هرتز حدود <strong>یک دهم</strong> مقدار آن در ۵۰ هرتز است و در بسیاری موارد می‌توان از آن صرف‌نظر نمود.</li>\n  <li>برای فرکانس‌های بالاتر، این موضوع بارزتر است و در این فرکانس‌ها امپدانس کل بدن به مقدار Z<sub>T</sub> (یا امپدانس داخلی بدن) تقلیل می‌یابد.</li>\n</ul>\n\n<h3>۵۴۱ — آثار عبور جریان متناوب با فرکانس ۱۰۰ هرتز تا ۱۰۰۰ هرتز از بدن انسان (ص ۲۰۳)</h3>\n<div class=\"note\">\n  <strong>تعریف ضریب فرکانس F<sub>f</sub>:</strong> عبارت است از نسبت یکی از مقادیر آستانه‌ای در فرکانس f به همان مقدار آستانه‌ای که در فرکانس ۵۰ یا ۶۰ هرتز دیده می‌شود.\n</div>\n<ul>\n  <li>برای ضریب فرکانس (F<sub>f</sub>) <strong>آستانهٔ درک</strong> ← شکل ۵۴۱-۱؛</li>\n  <li>برای ضریب فرکانس (F<sub>f</sub>) <strong>آستانهٔ رهایی</strong> ← شکل ۵۴۱-۲؛</li>\n  <li>برای مدت برقراری بیش از یک سیکل کار قلب، ضریب فرکانس (F<sub>f</sub>) <strong>آستانهٔ فیبریلاسیون بطنی</strong> برای مسیر جریان طولی ← شکل ۵۴۱-۳؛</li>\n  <li>برای مدت‌های کوتاه‌تر از یک سیکل کار قلب، <strong>اطلاعات تجربی وجود ندارد</strong>.</li>\n</ul>\n\n<figure>\n<svg viewBox=\"0 0 800 400\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" aria-label=\"شکل ۵۴۱-۱ تا ۵۴۱-۳ ضریب فرکانس بر حسب فرکانس\">\n  <style>\n    .ax{stroke:#1c2733;stroke-width:2;fill:none}\n    .gr{stroke:#d8e0e8;stroke-width:1}\n    .c1{stroke:#0b6e4f;stroke-width:2.8;fill:none}\n    .c2{stroke:#0f4c81;stroke-width:2.8;fill:none}\n    .c3{stroke:#b03030;stroke-width:2.8;fill:none}\n    .tk{font:12px Tahoma,sans-serif;fill:#1c2733}\n    .lb{font:12px Tahoma,sans-serif;fill:#1c2733}\n    .cl{font:13px Tahoma,sans-serif;font-weight:bold}\n  </style>\n  <line class=\"gr\" x1=\"50\" y1=\"330\" x2=\"590\" y2=\"330\"/>\n  <line class=\"gr\" x1=\"50\" y1=\"244\" x2=\"590\" y2=\"244\"/>\n  <line class=\"gr\" x1=\"50\" y1=\"158\" x2=\"590\" y2=\"158\"/>\n  <line class=\"gr\" x1=\"50\" y1=\"72\" x2=\"590\" y2=\"72\"/>\n  <line class=\"ax\" x1=\"50\" y1=\"35\" x2=\"50\" y2=\"350\"/>\n  <line class=\"ax\" x1=\"50\" y1=\"350\" x2=\"600\" y2=\"350\"/>\n  <!-- y ticks -->\n  <text class=\"tk\" x=\"40\" y=\"335\" text-anchor=\"end\">۱</text>\n  <text class=\"tk\" x=\"40\" y=\"248\" text-anchor=\"end\">۵</text>\n  <text class=\"tk\" x=\"40\" y=\"162\" text-anchor=\"end\">۱۰</text>\n  <text class=\"tk\" x=\"40\" y=\"76\" text-anchor=\"end\">۱۵</text>\n  <!-- x ticks -->\n  <text class=\"tk\" x=\"70\" y=\"370\" text-anchor=\"middle\">۵۰/۶۰</text>\n  <text class=\"tk\" x=\"189\" y=\"370\" text-anchor=\"middle\">۱۰۰</text>\n  <text class=\"tk\" x=\"308\" y=\"370\" text-anchor=\"middle\">۲۰۰</text>\n  <text class=\"tk\" x=\"381\" y=\"370\" text-anchor=\"middle\">۳۰۰</text>\n  <text class=\"tk\" x=\"462\" y=\"370\" text-anchor=\"middle\">۵۰۰</text>\n  <text class=\"tk\" x=\"590\" y=\"370\" text-anchor=\"middle\">۱۰۰۰</text>\n  <!-- Ff curves -->\n  <polyline class=\"c1\" points=\"70,330 189,326.5 308,325.7 381,324 462,321 590,308\"/>\n  <polyline class=\"c2\" points=\"70,330 189,328 308,325 381,323 462,319 590,315\"/>\n  <polyline class=\"c3\" points=\"70,330 189,311 308,276 381,244 462,180 590,30\"/>\n  <!-- labels -->\n  <text class=\"cl\" x=\"625\" y=\"48\" fill=\"#b03030\" text-anchor=\"end\">Ff فیبریلاسیون بطنی</text>\n  <text class=\"cl\" x=\"625\" y=\"305\" fill=\"#0b6e4f\" text-anchor=\"end\">Ff درک</text>\n  <text class=\"cl\" x=\"625\" y=\"325\" fill=\"#0f4c81\" text-anchor=\"end\">Ff رهایی</text>\n  <text class=\"lb\" x=\"470\" y=\"392\">فرکانس f (Hz)</text>\n  <text class=\"lb\" x=\"45\" y=\"30\" text-anchor=\"end\">ضریب فرکانس Ff</text>\n</svg>\n<figcaption>شکل ۵۴۱-۱ تا ۵۴۱-۳ — تغییرات ضریب فرکانس F<sub>f</sub> برحسب فرکانس برای آستانه‌های درک، رهایی و فیبریلاسیون بطنی (نمودار شماتیک؛ شکل‌های اصلی: ص ۲۰۴ و ۲۰۵)</figcaption>\n</figure>\n\n<table>\n  <caption>خواندن شکل‌های ۵۴۱-۱ تا ۵۴۱-۳ (ص ۲۰۴ و ۲۰۵)</caption>\n  <thead><tr><th>موضوع</th><th class=\"r\">نکته</th></tr></thead>\n  <tbody>\n    <tr><td>شکل ۵۴۱-۱ — آستانهٔ درک</td><td class=\"r\">F<sub>f</sub> تا حدود ۱۰۰ هرتز تقریباً ۱ است؛ سپس بالا می‌رود و در ۱۰۰۰ هرتز به حدود ۲ می‌رسد.</td></tr>\n    <tr><td>شکل ۵۴۱-۲ — آستانهٔ رهایی</td><td class=\"r\">روند صعودی مشابه؛ در ۱۰۰۰ هرتز به حدود ۱٫۶ می‌رسد.</td></tr>\n    <tr><td>شکل ۵۴۱-۳ — آستانهٔ فیبریلاسیون بطنی</td><td class=\"r\">برای مدت بیش از یک سیکل کار قلب و مسیر طولی جریان؛ در ۱۰۰۰ هرتز به حدود ۱۵ می‌رسد.</td></tr>\n  </tbody>\n</table>\n<p class=\"page-ref\">یعنی در فرکانس‌های بالاتر، برای ایجاد همان اثر، شدت جریان بیشتری لازم است؛ ضریب F<sub>f</sub> نشان می‌دهد آن آستانه چند برابر حالت ۵۰/۶۰ هرتز شده است.</p>\n\n<!-- ===================== 55 ===================== -->\n<h2 id=\"s55\">۵۵ — آثار عبور جریان‌هایی غیر از جریان متناوب و جریان مستقیم از بدن انسان (ص 203)</h2>\n<p>علاوه بر جریان‌های متناوب و مستقیم، انواع جریان‌های دیگر وجود دارند که نحوهٔ اثر آن‌ها بر انسان متفاوت است. استاندارد <strong>IEC 479-2</strong> حاوی مطالبی در این زمینه است که در اینجا چند عنوان از آن‌ها ذکر می‌شود:</p>\n<ol>\n  <li>جریان متناوب حاوی مؤلفهٔ جریان مستقیم؛</li>\n  <li>جریان متناوب با کنترل فاز؛</li>\n  <li>جریان متناوب با کنترل سیکلی؛</li>\n  <li>جریان تک سیکل ضربه‌ای.</li>\n</ol>\n\n<div class=\"note\">\n  <strong>جمع‌بندی سریع:</strong> ایمنی در برابر برق‌زدگی با ولتاژ تماس U<sub>T</sub> = Z<sub>T</sub> × I<sub>B</sub> در برابر زمان t سنجیده می‌شود. Z<sub>T</sub> از دو امپدانس پوست (ورودی و خروجی، مشابه هم) و امپدانس داخلی تشکیل شده است. امپدانس پوست به ولتاژ، فرکانس، زمان، سطح و فشار کنتاکت، رطوبت و دما بستگی دارد و با افزایش فرکانس کاهش می‌یابد. جدول ۵-۱ مقادیر آماری Z<sub>T</sub> را در سه صدک می‌دهد و برای R<sub>i</sub> در صدک ۵٪ مقدار ۵۰۰ اهم انتخاب می‌شود. در فرکانس‌های بالای ۱۰۰ هرتز، ضریب فرکانس F<sub>f</sub> نشان می‌دهد آستانه‌های اثر جریان چند برابر حالت ۵۰/۶۰ هرتز است (در ۱۰۰۰ هرتز: حدود ۲ برای درک، حدود ۱٫۶ برای رهایی و حدود ۱۵ برای فیبریلاسیون بطنی). در جریان متناوب ۵۰/۶۰ هرتز آستانهٔ درک ۰٫۵ میلی‌آمپر و آستانهٔ رهایی ۱۰ میلی‌آمپر فرض می‌شود. در جریان مستقیم آستانهٔ درک حدود ۲ میلی‌آمپر است، آستانهٔ رهایی زیر ۳۰۰ میلی‌آمپر قابل تشخیص نیست، مسیر دست به دست فیبریلاسیون بطنی ندارد و ضریب تعدیل k (بالارو به متناوب) حدود ۳٫۷۵ است. پاسخ سوال‌ها را در جدول کلید پایین صفحه ببینید.</div>\n</div>",
+  "questions_level1": [
+    {
+      "q": "نخستین چاپ استاندارد IEC 479 در چه سالی منتشر شد؟",
+      "options": [
+        "۱۹۶۹",
+        "۱۹۷۴",
+        "۱۹۸۴",
+        "۱۹۹۱"
+      ],
+      "answer": 1,
+      "hint": "پاسخ صحیح گزینهٔ «۱۹۷۴» است — طبق کتاب «راهنمای مبحث ۱۳ مقررات ملی ساختمان»، صفحهٔ ۱۸۷."
+    },
+    {
+      "q": "استاندارد IEC 479 تأثیر عبور کدام جریان‌ها را بر بدن انسان بررسی می‌کند؟",
+      "options": [
+        "متناوب و مستقیم",
+        "متناوب، مستقیم و جریانات مخصوص",
+        "متناوب، مستقیم و ضربه‌ای",
+        "فقط متناوب صنعتی ۵۰ تا ۶۰ هرتز"
+      ],
+      "answer": 1,
+      "hint": "پاسخ صحیح گزینهٔ «متناوب، مستقیم و جریانات مخصوص» است — طبق کتاب «راهنمای مبحث ۱۳ مقررات ملی ساختمان»، صفحهٔ ۱۸۷."
+    },
+    {
+      "q": "رابطهٔ ولتاژ، شدت جریان و امپدانس بدن که در اصول اولیه آمده کدام است؟",
+      "options": [
+        "I = U Z",
+        "Z = U I",
+        "U = I Z",
+        "U = I / Z"
+      ],
+      "answer": 2,
+      "hint": "پاسخ صحیح گزینهٔ «U = I Z» است — طبق کتاب «راهنمای مبحث ۱۳ مقررات ملی ساختمان»، صفحهٔ ۱۸۸."
+    },
+    {
+      "q": "خطرات برق‌زدگی بستگی به چه عاملی ندارد؟",
+      "options": [
+        "مسیر جریان از بدن",
+        "رنگ پوست فرد",
+        "شدت جریان",
+        "طول زمان برقراری جریان"
+      ],
+      "answer": 1,
+      "hint": "پاسخ صحیح گزینهٔ «رنگ پوست فرد» است — طبق کتاب «راهنمای مبحث ۱۳ مقررات ملی ساختمان»، صفحهٔ ۱۸۸."
+    },
+    {
+      "q": "امپدانس کل بدن انسان Z<sub>T</sub> از کدام اجزا تشکیل شده است؟",
+      "options": [
+        "Z<sub>p1</sub> و Z<sub>i</sub>",
+        "Z<sub>p1</sub> و Z<sub>p2</sub>",
+        "Z<sub>p1</sub>، Z<sub>i</sub> و Z<sub>p2</sub>",
+        "Z<sub>i</sub> و یک خازن"
+      ],
+      "answer": 2,
+      "hint": "پاسخ صحیح گزینهٔ «Zp1، Zi و Zp2» است — طبق کتاب «راهنمای مبحث ۱۳ مقررات ملی ساختمان»، صفحهٔ ۱۸۹."
+    },
+    {
+      "q": "مقاومت پوست بدن در مدل، به چه صورت تصور می‌شود؟",
+      "options": [
+        "یک مقاومت بزرگ که با یک خازن سری شده است",
+        "تعداد بیشماری مقاومت و خازن که به طور موازی با هم قرار گرفته‌اند",
+        "یک خازن خالص",
+        "دو دیود موازی"
+      ],
+      "answer": 1,
+      "hint": "پاسخ صحیح گزینهٔ «تعداد بیشماری مقاومت و خازن که به طور موازی با هم قرار گرفته‌اند» است — طبق کتاب «راهنمای مبحث ۱۳ مقررات ملی ساختمان»، صفحهٔ ۱۸۹."
+    },
+    {
+      "q": "کدام مورد در فهرست وابستگی‌های امپدانس پوست بدن نیست؟",
+      "options": [
+        "رنگ پوست",
+        "ولتاژ",
+        "فرکانس",
+        "سطح کنتاکت"
+      ],
+      "answer": 0,
+      "hint": "پاسخ صحیح گزینهٔ «رنگ پوست» است — طبق کتاب «راهنمای مبحث ۱۳ مقررات ملی ساختمان»، صفحهٔ ۱۸۹."
+    },
+    {
+      "q": "برای ولتاژهای تا ۵۰ ولت، امپدانس پوست حتی در مورد یک فرد معین بستگی زیادی به چه چیزهایی دارد؟",
+      "options": [
+        "فرکانس و زمان برقراری",
+        "سطح کنتاکت‌های تماس، دما و تنفس",
+        "مسیر جریان و رنگ پوست",
+        "جنس الکترود و طول بدن"
+      ],
+      "answer": 1,
+      "hint": "پاسخ صحیح گزینهٔ «سطح کنتاکت‌های تماس، دما و تنفس» است — طبق کتاب «راهنمای مبحث ۱۳ مقررات ملی ساختمان»، صفحهٔ ۱۸۹."
+    },
+    {
+      "q": "امپدانس پوست در ولتاژهای بین ۵۰ تا ۱۰۰ ولت چه رفتاری دارد؟",
+      "options": [
+        "ثابت می‌ماند و تغییری نمی‌کند",
+        "دو برابر می‌شود",
+        "به مقدار قابل ملاحظه‌ای کاهش می‌یابد و در صورت یاره‌شدن تقریباً صفر می‌شود",
+        "فقط به دما بستگی پیدا می‌کند"
+      ],
+      "answer": 2,
+      "hint": "پاسخ صحیح گزینهٔ «به مقدار قابل ملاحظه‌ای کاهش می‌یابد و در صورت یاره‌شدن تقریباً صفر می‌شود» است — طبق کتاب «راهنمای مبحث ۱۳ مقررات ملی ساختمان»، صفحهٔ ۱۸۹."
+    },
+    {
+      "q": "مؤلفهٔ امپدانس داخلی بدن عمدتاً چه نوعی است؟",
+      "options": [
+        "خازنی خالص",
+        "القایی",
+        "به طور کامل خازنی و بدون مقاومت",
+        "مقاومتی؛ چون مؤلفهٔ خازنی آن در برابر مقاومتی کوچک است"
+      ],
+      "answer": 3,
+      "hint": "پاسخ صحیح گزینهٔ «مقاومتی؛ چون مؤلفهٔ خازنی آن در برابر مقاومتی کوچک است» است — طبق کتاب «راهنمای مبحث ۱۳ مقررات ملی ساختمان»، صفحهٔ ۱۹۰."
+    },
+    {
+      "q": "مقاومت داخلی بدن در درجهٔ اول به چه چیزی بستگی دارد؟",
+      "options": [
+        "مسیر عبور جریان در بدن",
+        "رنگ پوست",
+        "دمای محیط",
+        "فرکانس جریان"
+      ],
+      "answer": 0,
+      "hint": "پاسخ صحیح گزینهٔ «مسیر عبور جریان در بدن» است — طبق کتاب «راهنمای مبحث ۱۳ مقررات ملی ساختمان»، صفحهٔ ۱۹۰."
+    },
+    {
+      "q": "اگر سطح تماس بسیار کوچک (در حد چند میلی‌متر مربع) باشد، مقاومت داخلی بدن چه می‌شود؟",
+      "options": [
+        "صفر می‌شود",
+        "تغییری نمی‌کند",
+        "مقدار بیشتری را به خود می‌گیرد",
+        "فقط به سطح کنتاکت بستگی پیدا می‌کند و مسیر جریان بی‌اثر می‌شود"
+      ],
+      "answer": 2,
+      "hint": "پاسخ صحیح گزینهٔ «مقدار بیشتری را به خود می‌گیرد» است — طبق کتاب «راهنمای مبحث ۱۳ مقررات ملی ساختمان»، صفحهٔ ۱۹۰."
+    },
+    {
+      "q": "مقاومت کل بدن شامل کدام مؤلفه‌ها است؟",
+      "options": [
+        "فقط مقاومتی",
+        "مقاومتی و خازنی",
+        "فقط خازنی",
+        "القایی و مقاومتی"
+      ],
+      "answer": 1,
+      "hint": "پاسخ صحیح گزینهٔ «مقاومتی و خازنی» است — طبق کتاب «راهنمای مبحث ۱۳ مقررات ملی ساختمان»، صفحهٔ ۱۹۱."
+    },
+    {
+      "q": "چرا امپدانس کل بدن در برابر جریان مستقیم بیشتر از جریان متناوب است؟",
+      "options": [
+        "چون جریان مستقیم مسیر دیگری در بدن انتخاب می‌کند",
+        "چون مقاومت داخلی با فرکانس زیاد می‌شود",
+        "چون خازن‌های پوست در جریان مستقیم پر نمی‌شوند",
+        "چون امپدانس پوست وابسته به فرکانس است و با بالا رفتن فرکانس کاهش می‌یابد"
+      ],
+      "answer": 3,
+      "hint": "پاسخ صحیح گزینهٔ «چون امپدانس پوست وابسته به فرکانس است و با بالا رفتن فرکانس کاهش می‌یابد» است — طبق کتاب «راهنمای مبحث ۱۳ مقررات ملی ساختمان»، صفحهٔ ۱۹۱."
+    },
+    {
+      "q": "حرف i در نشانهٔ اختصاری R<sub>i</sub> مخفف کدام کلمه است؟",
+      "options": [
+        "Internal (داخلی)",
+        "Insulation (عایق)",
+        "Impedance (امپدانس)",
+        "Initial (اولیه)"
+      ],
+      "answer": 3,
+      "hint": "پاسخ صحیح گزینهٔ «Initial (اولیه)» است — طبق کتاب «راهنمای مبحث ۱۳ مقررات ملی ساختمان»، صفحهٔ ۱۹۲."
+    },
+    {
+      "q": "در لحظهٔ برقراری جریان، مقاومت اولیهٔ بدن تقریباً برابر چه چیزی است؟",
+      "options": [
+        "امپدانس پوست Z<sub>p</sub>",
+        "امپدانس کل Z<sub>T</sub>",
+        "امپدانس داخلی Z<sub>i</sub>",
+        "مجموع Z<sub>p1</sub> و Z<sub>p2</sub>"
+      ],
+      "answer": 2,
+      "hint": "پاسخ صحیح گزینهٔ «امپدانس داخلی Zi» است — طبق کتاب «راهنمای مبحث ۱۳ مقررات ملی ساختمان»، صفحهٔ ۱۹۲."
+    },
+    {
+      "q": "رتبهٔ صدک (Percentile Rank) چه چیزی را بیان می‌کند؟",
+      "options": [
+        "درصد افرادی که مقاومت کل بدنشان از یک مقدار معین تجاوز نمی‌کند",
+        "میانگین مقاومت کل بدن در یک گروه آماری",
+        "بیشینهٔ مقاومت ممکن بدن انسان",
+        "نسبت امپدانس پوست به امپدانس داخلی"
+      ],
+      "answer": 0,
+      "hint": "پاسخ صحیح گزینهٔ «درصد افرادی که مقاومت کل بدنشان از یک مقدار معین تجاوز نمی‌کند» است — طبق کتاب «راهنمای مبحث ۱۳ مقررات ملی ساختمان»، صفحهٔ ۱۹۲."
+    },
+    {
+      "q": "طبق جدول ۵-۱، امپدانس کل بدن در ولتاژ تماس ۲۵ ولت برای صدک ۵۰٪ چند اهم است؟",
+      "options": [
+        "۳۲۵۰",
+        "۱۷۵۰",
+        "۶۱۰۰",
+        "۲۶۲۵"
+      ],
+      "answer": 0,
+      "hint": "پاسخ صحیح گزینهٔ «۳۲۵۰» است — طبق کتاب «راهنمای مبحث ۱۳ مقررات ملی ساختمان»، صفحهٔ ۱۹۳."
+    },
+    {
+      "q": "برای ولتاژهای تا ۵۰ ولت، اگر کنتاکت‌ها با آب معمولی تر شوند، مقاومت به چه مقدار کمتر از حالت خشک خواهد بود؟",
+      "options": [
+        "۵۰٪ تا ۷۵٪",
+        "۱۰٪ تا ۲۵٪",
+        "۳۰٪ تا ۴۰٪",
+        "کمتر از ۵٪"
+      ],
+      "answer": 1,
+      "hint": "پاسخ صحیح گزینهٔ «۱۰٪ تا ۲۵٪» است — طبق کتاب «راهنمای مبحث ۱۳ مقررات ملی ساختمان»، صفحهٔ ۱۹۲."
+    },
+    {
+      "q": "در بند ملاحظات عمومی (۵۰۰-۱) مهم‌ترین خطر برق چه بیان شده است؟",
+      "options": [
+        "سوختن سیم‌کشی ساختمان",
+        "قطع برق و خسارت اقتصادی",
+        "خرابی تجهیزات اندازه‌گیری",
+        "بروز برق‌زدگی در موجودات زنده در نتیجهٔ تماس با برق"
+      ],
+      "answer": 3,
+      "hint": "پاسخ صحیح گزینهٔ «بروز برق‌زدگی در موجودات زنده در نتیجهٔ تماس با برق» است — طبق کتاب «راهنمای مبحث ۱۳ مقررات ملی ساختمان»، صفحهٔ ۱۸۷."
+    }
+  ],
+  "questions_level2": [
+    {
+      "q": "طبق جدول ۵-۱، امپدانس کل بدن در ولتاژ ۲۲۰ ولت برای صدک ۵٪ چند اهم است؟",
+      "options": [
+        "۱۰۰۰",
+        "۲۱۲۵",
+        "۱۳۵۰",
+        "۱۲۰۰"
+      ],
+      "answer": 0,
+      "hint": "پاسخ صحیح گزینهٔ «۱۰۰۰» است — طبق کتاب «راهنمای مبحث ۱۳ مقررات ملی ساختمان»، صفحهٔ ۱۹۳."
+    },
+    {
+      "q": "طبق جدول ۵-۱، امپدانس کل بدن در ولتاژ ۵۰ ولت برای صدک ۹۵٪ چند اهم است؟",
+      "options": [
+        "۲۶۲۵",
+        "۳۵۰۰",
+        "۳۲۰۰",
+        "۴۳۷۵"
+      ],
+      "answer": 3,
+      "hint": "پاسخ صحیح گزینهٔ «۴۳۷۵» است — طبق کتاب «راهنمای مبحث ۱۳ مقررات ملی ساختمان»، صفحهٔ ۱۹۳."
+    },
+    {
+      "q": "در ردیف «مقدار حد (مجاز)» جدول ۵-۱، مقادیر به ترتیب صدک‌های ۵٪، ۵۰٪ و ۹۵٪ کدام است؟",
+      "options": [
+        "۶۵۰، ۷۵۰، ۸۵۰",
+        "۷۵۰، ۶۵۰، ۸۵۰",
+        "۶۵۰، ۸۵۰، ۷۵۰",
+        "۸۵۰، ۷۵۰، ۶۵۰"
+      ],
+      "answer": 0,
+      "hint": "پاسخ صحیح گزینهٔ «۶۵۰، ۷۵۰، ۸۵۰» است — طبق کتاب «راهنمای مبحث ۱۳ مقررات ملی ساختمان»، صفحهٔ ۱۹۳."
+    },
+    {
+      "q": "طبق جدول ۵-۱، امپدانس کل بدن در ولتاژ ۷۰۰ ولت برای صدک ۵۰٪ چند اهم است؟",
+      "options": [
+        "۱۱۰۰",
+        "۷۵۰",
+        "۱۵۵۰",
+        "۱۰۵۰"
+      ],
+      "answer": 0,
+      "hint": "پاسخ صحیح گزینهٔ «۱۱۰۰» است — طبق کتاب «راهنمای مبحث ۱۳ مقررات ملی ساختمان»، صفحهٔ ۱۹۳."
+    },
+    {
+      "q": "در جدول ۵-۱ مقادیر امپدانس برای ولتاژهای ۱۰۰ و ۱۲۵ ولت یکسان‌اند؛ این مقدار برای صدک ۵٪ چند اهم است؟",
+      "options": [
+        "۱۸۷۵",
+        "۳۲۰۰",
+        "۳۲۵۰",
+        "۱۲۰۰"
+      ],
+      "answer": 3,
+      "hint": "پاسخ صحیح گزینهٔ «۱۲۰۰» است — طبق کتاب «راهنمای مبحث ۱۳ مقررات ملی ساختمان»، صفحهٔ ۱۹۳."
+    },
+    {
+      "q": "شکل ۵۱۵-۲ گسترهٔ امپدانس کل بدن را تا چه ولتاژی نشان می‌دهد؟",
+      "options": [
+        "۷۰۰ ولت",
+        "۵۰۰۰ ولت",
+        "۱۰۰۰ ولت",
+        "۲۲۰۰ ولت"
+      ],
+      "answer": 1,
+      "hint": "پاسخ صحیح گزینهٔ «۵۰۰۰ ولت» است — طبق کتاب «راهنمای مبحث ۱۳ مقررات ملی ساختمان»، صفحهٔ ۱۹۴."
+    },
+    {
+      "q": "مقدار مقاومت اولیهٔ بدن R<sub>i</sub> برای مسیر جریان دست به دست یا پا، در صدک ۵٪ چند اهم انتخاب می‌شود؟",
+      "options": [
+        "۷۵۰ اهم",
+        "۱۰۰۰ اهم",
+        "۵۰۰ اهم",
+        "۱۷۵۰ اهم"
+      ],
+      "answer": 2,
+      "hint": "پاسخ صحیح گزینهٔ «۵۰۰ اهم» است — طبق کتاب «راهنمای مبحث ۱۳ مقررات ملی ساختمان»، صفحهٔ ۱۹۴."
+    },
+    {
+      "q": "برای ولتاژهای بیش از حدود ۱۵۰ ولت، اثر رطوبت و سطح کنتاکت‌های تماس بر مقاومت کل بدن Z<sub>T</sub> چگونه است؟",
+      "options": [
+        "کم است",
+        "بسیار زیاد است",
+        "فقط از طریق دما ظاهر می‌شود",
+        "برعکس ولتاژهای کم، ناچیز نیست و مقاومت را به صفر می‌رساند"
+      ],
+      "answer": 0,
+      "hint": "پاسخ صحیح گزینهٔ «کم است» است — طبق کتاب «راهنمای مبحث ۱۳ مقررات ملی ساختمان»، صفحهٔ ۱۹۲."
+    },
+    {
+      "q": "اگر به جای آب از مایعات هادی روی کنتاکت‌ها استفاده شود (حدولتاژ ۵۰ ولت)، مقادیر مقاومت چه می‌شود؟",
+      "options": [
+        "به یک‌چهارم حالت خشک می‌رسد",
+        "تغییری نمی‌کند",
+        "ممکن است به نصف حالت خشک برسد",
+        "دو برابر حالت خشک می‌شود"
+      ],
+      "answer": 2,
+      "hint": "پاسخ صحیح گزینهٔ «ممکن است به نصف حالت خشک برسد» است — طبق کتاب «راهنمای مبحث ۱۳ مقررات ملی ساختمان»، صفحهٔ ۱۹۲."
+    },
+    {
+      "q": "بخش ۵۲ بر اساس یافته‌های کدام فرکانس است و در دو انتهای پهنهٔ فرکانس‌ها چه اتفاقی می‌افتد؟",
+      "options": [
+        "۵۰ تا ۶۰ هرتز؛ مقادیر آستانه‌ای در دو انتها ضعیف‌تر است",
+        "۱۰۰ تا ۱۰۰۰ هرتز؛ در دو انتها اثری ندارد",
+        "۱۵ تا ۱۰۰ هرتز؛ در دو انتها یکسان است",
+        "۵۰ تا ۶۰ هرتز؛ مقادیر آستانه‌ای در هر دو انتهای پهنه شدیدتر است"
+      ],
+      "answer": 3,
+      "hint": "پاسخ صحیح گزینهٔ «۵۰ تا ۶۰ هرتز؛ مقادیر آستانه‌ای در هر دو انتهای پهنه شدیدتر است» است — طبق کتاب «راهنمای مبحث ۱۳ مقررات ملی ساختمان»، صفحهٔ ۱۹۴."
+    },
+    {
+      "q": "شدت جریان‌های تعیین‌شده در بخش ۵۲ بر حسب چه کمیتی بیان شده است؟",
+      "options": [
+        "مقدار بیشینه",
+        "مقدار متوسط",
+        "مقدار لحظه‌ای در لحظهٔ برقراری",
+        "مقدار مؤثر"
+      ],
+      "answer": 3,
+      "hint": "پاسخ صحیح گزینهٔ «مقدار مؤثر» است — طبق کتاب «راهنمای مبحث ۱۳ مقررات ملی ساختمان»، صفحهٔ ۱۹۴."
+    },
+    {
+      "q": "حداقل شدت جریانی که احساس در بدن ایجاد می‌کند (آستانهٔ درک) به چند عامل بستگی دارد؟",
+      "options": [
+        "سه عامل",
+        "دو عامل",
+        "پنج عامل",
+        "هفت عامل"
+      ],
+      "answer": 0,
+      "hint": "پاسخ صحیح گزینهٔ «سه عامل» است — طبق کتاب «راهنمای مبحث ۱۳ مقررات ملی ساختمان»، صفحهٔ ۱۹۴."
+    },
+    {
+      "q": "اثر زیاد شدن فرکانس بر امپدانس پوست بدن چیست؟",
+      "options": [
+        "افزایش می‌یابد",
+        "تغییری نمی‌کند",
+        "از مقدار آن کاسته می‌شود",
+        "فقط در ولتاژهای بالای ۱۰۰۰ ولت تغییر می‌کند"
+      ],
+      "answer": 2,
+      "hint": "پاسخ صحیح گزینهٔ «از مقدار آن کاسته می‌شود» است — طبق کتاب «راهنمای مبحث ۱۳ مقررات ملی ساختمان»، صفحهٔ ۱۸۹."
+    },
+    {
+      "q": "طبق شکل ۵۱۲-۱، امپدانس بین یک دست و هر دو پا چند درصد امپدانس دست به دست است؟",
+      "options": [
+        "۵۰٪",
+        "۱۰۰٪",
+        "۷۵٪",
+        "۲۵٪"
+      ],
+      "answer": 2,
+      "hint": "پاسخ صحیح گزینهٔ «۷۵٪» است — طبق کتاب «راهنمای مبحث ۱۳ مقررات ملی ساختمان»، صفحهٔ ۱۹۱."
+    },
+    {
+      "q": "طبق شکل ۵۱۲-۱، امپدانس بین دو دست و هر دو پا چند درصد امپدانس دست به دست است؟",
+      "options": [
+        "۷۵٪",
+        "۵۰٪",
+        "۱۰۰٪",
+        "۳۵٪"
+      ],
+      "answer": 1,
+      "hint": "پاسخ صحیح گزینهٔ «۵۰٪» است — طبق کتاب «راهنمای مبحث ۱۳ مقررات ملی ساختمان»، صفحهٔ ۱۹۱."
+    },
+    {
+      "q": "در شکل ۵۱۲-۱، کدام مسیر به عنوان مبنای ۱۰۰٪ انتخاب شده است؟",
+      "options": [
+        "یک دست به هر دو پا",
+        "دو دست به هر دو پا",
+        "دست به سر",
+        "دست به دست"
+      ],
+      "answer": 3,
+      "hint": "پاسخ صحیح گزینهٔ «دست به دست» است — طبق کتاب «راهنمای مبحث ۱۳ مقررات ملی ساختمان»، صفحهٔ ۱۹۱."
+    },
+    {
+      "q": "چرا در شکل ۵۱۰-۱ مدار واقعی امپدانس داخلی به صورت خط‌چین نشان داده شده است؟",
+      "options": [
+        "چون امپدانس داخلی فقط خازنی است",
+        "چون اندازه‌گیری آن ممکن نبوده است",
+        "چون مؤلفهٔ خازنی آن در برابر مؤلفهٔ مقاومتی کوچک و قابل اغماض است",
+        "چون در بدن انسان فقط در مسیر دست به پا وجود دارد"
+      ],
+      "answer": 2,
+      "hint": "پاسخ صحیح گزینهٔ «چون مؤلفهٔ خازنی آن در برابر مؤلفهٔ مقاومتی کوچک و قابل اغماض است» است — طبق کتاب «راهنمای مبحث ۱۳ مقررات ملی ساختمان»، صفحهٔ ۱۹۰."
+    },
+    {
+      "q": "متن کامل اصل استاندارد (یا مشابه فارسی آن) توسط کدام مؤسسه منتشر می‌شود؟",
+      "options": [
+        "IEC",
+        "ISIRI (مؤسسهٔ استاندارد و تحقیقات صنعتی ایران)",
+        "ISO",
+        "سازمان نظام مهندسی ساختمان"
+      ],
+      "answer": 1,
+      "hint": "پاسخ صحیح گزینهٔ «ISIRI (مؤسسهٔ استاندارد و تحقیقات صنعتی ایران)» است — طبق کتاب «راهنمای مبحث ۱۳ مقررات ملی ساختمان»، صفحهٔ ۱۸۷."
+    },
+    {
+      "q": "در بخش ۵۴، برای اطلاع از اثر فرکانس‌های بالا به کدام استاندارد ارجاع داده شده و چه توضیحی دربارهٔ آن آمده است؟",
+      "options": [
+        "IEC 479-1؛ اطلاعات آن بسیار کامل است",
+        "IEC 364؛ فقط برای جریان مستقیم است",
+        "ISIRI 479؛ هیچ اطلاعاتی ندارد",
+        "IEC 479-2؛ اطلاعات آن چندان کامل نیست"
+      ],
+      "answer": 3,
+      "hint": "پاسخ صحیح گزینهٔ «IEC 479-2؛ اطلاعات آن چندان کامل نیست» است — طبق کتاب «راهنمای مبحث ۱۳ مقررات ملی ساختمان»، صفحهٔ ۲۰۳."
+    },
+    {
+      "q": "طبق بند ۵۴۰، جریان با فرکانس ۴۰۰ هرتز در کدام صنعت به کار می‌رود؟",
+      "options": [
+        "صنایع نساجی",
+        "جوشکاری",
+        "صنایع هوایی",
+        "الکتروتراپی"
+      ],
+      "answer": 2,
+      "hint": "پاسخ صحیح گزینهٔ «صنایع هوایی» است — طبق کتاب «راهنمای مبحث ۱۳ مقررات ملی ساختمان»، صفحهٔ ۲۰۳."
+    },
+    {
+      "q": "در بند ۵۴۰، فرکانس ۴۵۰ هرتز برای چه کاری ذکر شده است؟",
+      "options": [
+        "ابزار کار و جوشکاری",
+        "ارسال علایم در خطوط انتقال نیرو",
+        "الکتروتراپی",
+        "صنایع نساجی"
+      ],
+      "answer": 0,
+      "hint": "پاسخ صحیح گزینهٔ «ابزار کار و جوشکاری» است — طبق کتاب «راهنمای مبحث ۱۳ مقررات ملی ساختمان»، صفحهٔ ۲۰۳."
+    },
+    {
+      "q": "در بند ۵۴۰، فرکانس‌های ۴۰۰۰ تا ۵۰۰۰ هرتز برای چه کاری بیان شده است؟",
+      "options": [
+        "الکتروتراپی",
+        "صنایع هوایی",
+        "جوشکاری",
+        "کنترل خطوط انتقال نیرو"
+      ],
+      "answer": 0,
+      "hint": "پاسخ صحیح گزینهٔ «الکتروتراپی» است — طبق کتاب «راهنمای مبحث ۱۳ مقررات ملی ساختمان»، صفحهٔ ۲۰۳."
+    },
+    {
+      "q": "در بند ۵۴۰، فرکانس‌های ۲۰ کیلوهرتز تا یک مگاهرتز برای چه کاری به کار می‌روند؟",
+      "options": [
+        "ابزار کار و جوشکاری",
+        "صنایع نساجی",
+        "ارسال علایم و کنترل در خطوط انتقال نیرو",
+        "الکتروتراپی"
+      ],
+      "answer": 2,
+      "hint": "پاسخ صحیح گزینهٔ «ارسال علایم و کنترل در خطوط انتقال نیرو» است — طبق کتاب «راهنمای مبحث ۱۳ مقررات ملی ساختمان»، صفحهٔ ۲۰۳."
+    },
+    {
+      "q": "در بند ۵۴۰، فرکانس ۱۰۰ هرتز برای کدام کاربرد ذکر شده است؟",
+      "options": [
+        "صنایع هوایی",
+        "الکتروتراپی",
+        "جوشکاری",
+        "صنایع نساجی"
+      ],
+      "answer": 3,
+      "hint": "پاسخ صحیح گزینهٔ «صنایع نساجی» است — طبق کتاب «راهنمای مبحث ۱۳ مقررات ملی ساختمان»، صفحهٔ ۲۰۳."
+    },
+    {
+      "q": "امپدانس پوست بدن در فرکانس ۵۰۰ هرتز، حدوداً چه نسبتی با مقدار آن در ۵۰ هرتز دارد؟",
+      "options": [
+        "حدود دو برابر",
+        "حدود یک دهم",
+        "حدود نصف",
+        "تقریباً برابر"
+      ],
+      "answer": 1,
+      "hint": "پاسخ صحیح گزینهٔ «حدود یک دهم» است — طبق کتاب «راهنمای مبحث ۱۳ مقررات ملی ساختمان»، صفحهٔ ۲۰۳."
+    },
+    {
+      "q": "ضریب فرکانس F<sub>f</sub> چگونه تعریف می‌شود؟",
+      "options": [
+        "نسبت فرکانس f به فرکانس ۵۰ هرتز",
+        "حاصل‌ضرب امپدانس کل بدن در شدت جریان",
+        "نسبت یکی از مقادیر آستانه‌ای در فرکانس f به همان مقدار آستانه‌ای که در ۵۰ یا ۶۰ هرتز دیده می‌شود",
+        "نسبت امپدانس پوست در ۵۰۰ هرتز به امپدانس داخلی"
+      ],
+      "answer": 2,
+      "hint": "پاسخ صحیح گزینهٔ «نسبت یکی از مقادیر آستانه‌ای در فرکانس f به همان مقدار آستانه‌ای که در ۵۰ یا ۶۰ هرتز دیده می‌شود» است — طبق کتاب «راهنمای مبحث ۱۳ مقررات ملی ساختمان»، صفحهٔ ۲۰۳."
+    },
+    {
+      "q": "ضریب فرکانس F<sub>f</sub> برای آستانهٔ درک در کدام شکل آمده است؟",
+      "options": [
+        "شکل ۵۴۱-۱",
+        "شکل ۵۴۱-۲",
+        "شکل ۵۴۱-۳",
+        "شکل ۵۱۵-۲"
+      ],
+      "answer": 0,
+      "hint": "پاسخ صحیح گزینهٔ «شکل ۵۴۱-۱» است — طبق کتاب «راهنمای مبحث ۱۳ مقررات ملی ساختمان»، صفحهٔ ۲۰۳."
+    },
+    {
+      "q": "ضریب فرکانس F<sub>f</sub> برای آستانهٔ رهایی در کدام شکل آمده است؟",
+      "options": [
+        "شکل ۵۴۱-۱",
+        "شکل ۵۴۱-۳",
+        "شکل ۵۱۰-۱",
+        "شکل ۵۴۱-۲"
+      ],
+      "answer": 3,
+      "hint": "پاسخ صحیح گزینهٔ «شکل ۵۴۱-۲» است — طبق کتاب «راهنمای مبحث ۱۳ مقررات ملی ساختمان»، صفحهٔ ۲۰۳."
+    },
+    {
+      "q": "شکل ۵۴۱-۳ (F<sub>f</sub> آستانهٔ فیبریلاسیون بطنی) برای چه مدت برقراری و چه مسیری از جریان است؟",
+      "options": [
+        "مدت کمتر از یک سیکل کار قلب و مسیر دست به دست",
+        "مدت بیش از یک سیکل کار قلب و مسیر طولی جریان",
+        "هر مدتی، بدون توجه به مسیر جریان",
+        "فقط تماس کوتاه‌مدت دست به پا"
+      ],
+      "answer": 1,
+      "hint": "پاسخ صحیح گزینهٔ «مدت بیش از یک سیکل کار قلب و مسیر طولی جریان» است — طبق کتاب «راهنمای مبحث ۱۳ مقررات ملی ساختمان»، صفحهٔ ۲۰۳."
+    },
+    {
+      "q": "دربارهٔ ضریب فرکانس آستانهٔ فیبریلاسیون بطنی برای مدت‌های کوتاه‌تر از یک سیکل کار قلب، کتاب چه می‌گوید؟",
+      "options": [
+        "برابر همان مقادیر شکل ۵۴۱-۳ است",
+        "ضریب فرکانس برابر یک است",
+        "اطلاعات تجربی وجود ندارد",
+        "فقط برای جریان مستقیم بررسی شده است"
+      ],
+      "answer": 2,
+      "hint": "پاسخ صحیح گزینهٔ «اطلاعات تجربی وجود ندارد» است — طبق کتاب «راهنمای مبحث ۱۳ مقررات ملی ساختمان»، صفحهٔ ۲۰۳."
+    },
+    {
+      "q": "طبق شکل ۵۴۱-۳، ضریب فرکانس F<sub>f</sub> در فرکانس ۱۰۰۰ هرتز چقدر است؟",
+      "options": [
+        "حدود ۲",
+        "حدود ۱٫۶",
+        "حدود ۵",
+        "حدود ۱۵"
+      ],
+      "answer": 3,
+      "hint": "پاسخ صحیح گزینهٔ «حدود ۱۵» است — طبق کتاب «راهنمای مبحث ۱۳ مقررات ملی ساختمان»، صفحهٔ ۲۰۵."
+    },
+    {
+      "q": "طبق شکل ۵۴۱-۱، ضریب فرکانس F<sub>f</sub> آستانهٔ درک در فرکانس ۱۰۰۰ هرتز به چه حدودی می‌رسد؟",
+      "options": [
+        "حدود ۱",
+        "حدود ۲",
+        "حدود ۱۵",
+        "حدود ۱۰"
+      ],
+      "answer": 1,
+      "hint": "پاسخ صحیح گزینهٔ «حدود ۲» است — طبق کتاب «راهنمای مبحث ۱۳ مقررات ملی ساختمان»، صفحهٔ ۲۰۴."
+    },
+    {
+      "q": "طبق شکل ۵۴۱-۲، ضریب فرکانس F<sub>f</sub> آستانهٔ رهایی در فرکانس ۱۰۰۰ هرتز به چه حدودی می‌رسد؟",
+      "options": [
+        "حدود ۱٫۶",
+        "حدود ۵",
+        "حدود ۲",
+        "حدود ۱۵"
+      ],
+      "answer": 0,
+      "hint": "پاسخ صحیح گزینهٔ «حدود ۱٫۶» است — طبق کتاب «راهنمای مبحث ۱۳ مقررات ملی ساختمان»، صفحهٔ ۲۰۴."
+    },
+    {
+      "q": "طبق شکل‌های ۵۴۱، ضریب فرکانس تا حدود چه فرکانسی تقریباً برابر ۱ است؟",
+      "options": [
+        "تا حدود ۱۰۰ هرتز",
+        "تا حدود ۳۰۰ هرتز",
+        "تا حدود ۵۰۰ هرتز",
+        "تا حدود ۱۰۰۰ هرتز"
+      ],
+      "answer": 0,
+      "hint": "پاسخ صحیح گزینهٔ «تا حدود ۱۰۰ هرتز» است — طبق کتاب «راهنمای مبحث ۱۳ مقررات ملی ساختمان»، صفحهٔ ۲۰۴ و ۲۰۵."
+    },
+    {
+      "q": "کدام مورد جزء چهار نوع جریان ذکرشده در بخش ۵۵ (بر پایهٔ IEC 479-2) نیست؟",
+      "options": [
+        "جریان متناوب حاوی مؤلفهٔ جریان مستقیم",
+        "جریان متناوب با کنترل فاز",
+        "جریان مستقیم پالسی با کنترل فرکانس",
+        "جریان تک سیکل ضربه‌ای"
+      ],
+      "answer": 2,
+      "hint": "پاسخ صحیح گزینهٔ «جریان مستقیم پالسی با کنترل فرکانس» است — طبق کتاب «راهنمای مبحث ۱۳ مقررات ملی ساختمان»، صفحهٔ ۲۰۳."
+    },
+    {
+      "q": "در شکل ۵۱۰-۱، رابطهٔ امپدانس‌های Z<sub>p1</sub> و Z<sub>p2</sub> چگونه است؟",
+      "options": [
+        "Z<sub>p1</sub> همیشه دو برابر Z<sub>p2</sub> است",
+        "Z<sub>p2</sub> همیشه صفر است",
+        "فقط یکی از آن‌ها خازنی است",
+        "مشابه هم هستند"
+      ],
+      "answer": 3,
+      "hint": "پاسخ صحیح گزینهٔ «مشابه هم هستند» است — طبق کتاب «راهنمای مبحث ۱۳ مقررات ملی ساختمان»، صفحهٔ ۱۸۹."
+    },
+    {
+      "q": "اگر در ولتاژهای بالا پوست دچار پارگی شود (امپدانس پوست تقریباً صفر گردد)، امپدانس کل بدن Z<sub>T</sub> برابر چه می‌شود؟",
+      "options": [
+        "Z<sub>p1</sub>",
+        "Z<sub>i</sub>",
+        "دو برابر Z<sub>p1</sub>",
+        "صفر"
+      ],
+      "answer": 1,
+      "hint": "پاسخ صحیح گزینهٔ «Zi» است — طبق کتاب «راهنمای مبحث ۱۳ مقررات ملی ساختمان»، صفحهٔ ۱۹۱."
+    },
+    {
+      "q": "اندازه‌گیری‌های جدول ۵-۱ بر روی چه افرادی و با چه سطح کنتاکتی انجام شده است؟",
+      "options": [
+        "کودکان؛ سطح کنتاکت ۱ میلی‌متر مربع؛ شرایط مرطوب",
+        "فقط مردان بالغ؛ سطح کنتاکت ۵۰۰ میلی‌متر مربع؛ شرایط خشک",
+        "حیوانات آزمایشگاهی؛ سطح کنتاکت بزرگ؛ شرایط مرطوب",
+        "زن و مرد بالغ؛ سطح کنتاکت ۵۰ تا ۱۰۰ میلی‌متر مربع؛ شرایط خشک"
+      ],
+      "answer": 3,
+      "hint": "پاسخ صحیح گزینهٔ «زن و مرد بالغ؛ سطح کنتاکت ۵۰ تا ۱۰۰ میلی‌متر مربع؛ شرایط خشک» است — طبق کتاب «راهنمای مبحث ۱۳ مقررات ملی ساختمان»، صفحهٔ ۱۹۲."
+    },
+    {
+      "q": "دربارهٔ رابطهٔ U = I Z کدام جمله درست است؟",
+      "options": [
+        "رابطه‌ای است که فقط برای جریان مستقیم کاربرد دارد",
+        "رابطه‌ای ساده و ناگسستنی است، ولی Z مقدار ثابتی ندارد و عددی آماری است",
+        "در آن Z همیشه ثابت و برابر ۵۰۰ اهم است",
+        "نشان می‌دهد ولتاژ هیچ نقشی در برق‌زدگی ندارد"
+      ],
+      "answer": 1,
+      "hint": "پاسخ صحیح گزینهٔ «رابطه‌ای ساده و ناگسستنی است، ولی Z مقدار ثابتی ندارد و عددی آماری است» است — طبق کتاب «راهنمای مبحث ۱۳ مقررات ملی ساختمان»، صفحهٔ ۱۸۸."
+    },
+    {
+      "q": "در ملاک تأمین ایمنی، ولتاژ تماس U<sub>T</sub> چگونه به دست می‌آید؟",
+      "options": [
+        "حاصل‌ضرب امپدانس کل بدن Z<sub>T</sub> در شدت جریان I<sub>B</sub>",
+        "حاصل‌ضرب امپدانس پوست در زمان برقراری t",
+        "نسبت شدت جریان به زمان برقراری",
+        "مجموع Z<sub>T</sub> و I<sub>B</sub>"
+      ],
+      "answer": 0,
+      "hint": "پاسخ صحیح گزینهٔ «حاصل‌ضرب امپدانس کل بدن ZT در شدت جریان IB» است — طبق کتاب «راهنمای مبحث ۱۳ مقررات ملی ساختمان»، صفحهٔ ۱۸۸."
+    }
+  ]
   },
 /* ================= فصل ۶ (نسخه کامل و اصلاح‌شده با راهنما) ================= */
   {
