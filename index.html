@@ -1,0 +1,131 @@
+<!DOCTYPE html>
+<html lang="fa" dir="rtl">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>راهنمای مبحث ۱۳ - تأسیسات برقی</title>
+  <link rel="icon" type="image/jpeg" href="cover.jpg">
+  <script>
+    (function () {
+      var v = null;
+      try { v = localStorage.getItem('m13_data_version'); } catch (e) {}
+      var q = v ? '?v=' + encodeURIComponent(v) : '';
+      document.write('<link rel="stylesheet" href="style.css' + q + '">');
+    })();
+  </script>
+  <link href="https://cdn.jsdelivr.net/gh/rastikerdar/vazirmatn@v33.003/Vazirmatn-font-face.css" rel="stylesheet">
+</head>
+<body>
+  <div id="home" class="page active">
+    <div class="header">
+      <div class="cover-box">
+        <img src="cover.jpg" alt="جلد کتاب" class="cover-img">
+      </div>
+      <h1>راهنمای مبحث ۱۳</h1>
+      <h2>طرح و اجرای تأسیسات برقی ساختمان‌ها</h2>
+      <p class="designer">طراح: دکتر مهدی قاسمی - ویراستار: خانم مهندس صبا قانع پور</p>
+    </div>
+    <div class="home-tools">
+      <div class="search-box">
+        <input id="searchInput" type="search" placeholder="جست‌وجو در متن فصل‌ها..." oninput="onSearchInput()">
+      </div>
+      <div class="tool-buttons">
+        <button class="tool-btn" onclick="openReport()">📊 گزارش پیشرفت</button>
+        <button class="tool-btn" onclick="openSettings()">⚙ تنظیمات</button>
+      </div>
+      <div id="searchResults"></div>
+    </div>
+    <div class="chapters">
+      <h3>فصل‌ها و پیوست‌های آموزشی</h3>
+      <div id="chapterList"></div>
+    </div>
+  </div>
+
+  <div id="study" class="page">
+    <div class="topbar">
+      <button class="btn-home" onclick="goHome()">🏠 خانه</button>
+      <button class="btn-back" onclick="goBack()">↩ بازگشت</button>
+      <button class="btn-settings" onclick="openSettings()">⚙ تنظیمات</button>
+    </div>
+    <div id="chapterContent"></div>
+  </div>
+
+  <div id="quiz" class="page">
+    <div class="topbar">
+      <button class="btn-home" onclick="goHome()">🏠 خانه</button>
+      <button class="btn-back" onclick="goBack()">↩ بازگشت</button>
+      <button class="btn-settings" onclick="openSettings()">⚙ تنظیمات</button>
+    </div>
+    <div id="quizContent"></div>
+  </div>
+
+  <div id="review" class="page">
+    <div class="topbar">
+      <button class="btn-home" onclick="goHome()">🏠 خانه</button>
+      <button class="btn-back" onclick="goBack()">↩ بازگشت</button>
+      <button class="btn-settings" onclick="openSettings()">⚙ تنظیمات</button>
+    </div>
+    <div id="reviewContent"></div>
+  </div>
+
+  <div id="report" class="page">
+    <div class="topbar">
+      <button class="btn-home" onclick="goHome()">🏠 خانه</button>
+      <button class="btn-back" onclick="goBack()">↩ بازگشت</button>
+      <button class="btn-settings" onclick="openSettings()">⚙ تنظیمات</button>
+    </div>
+    <div id="reportContent"></div>
+  </div>
+
+  <div id="settingsModal" class="modal" onclick="if(event.target===this) closeSettings()">
+    <div class="modal-box">
+      <h3>⚙ تنظیمات</h3>
+      <div class="setting-row">
+        <span>حالت تیره</span>
+        <button id="darkToggle" class="tool-btn" onclick="toggleDark()">خاموش</button>
+      </div>
+      <div class="setting-row">
+        <span>اندازهٔ نوشته</span>
+        <span class="font-btns">
+          <button class="font-btn" data-font="sm" onclick="setFont('sm')">کوچک</button>
+          <button class="font-btn" data-font="md" onclick="setFont('md')">متوسط</button>
+          <button class="font-btn" data-font="lg" onclick="setFont('lg')">بزرگ</button>
+          <button class="font-btn" data-font="xl" onclick="setFont('xl')">خیلی بزرگ</button>
+        </span>
+      </div>
+      <div class="setting-row">
+        <span>پشتیبان‌گیری</span>
+        <button class="tool-btn" onclick="downloadBackup()">⬇ دریافت فایل پشتیبان</button>
+      </div>
+      <div class="setting-row">
+        <span>بازیابی</span>
+        <button class="tool-btn" onclick="document.getElementById('restoreFile').click()">⬆ بازیابی از فایل</button>
+        <input id="restoreFile" type="file" accept="application/json,.json" style="display:none" onchange="restoreBackup(this)">
+      </div>
+      <div class="setting-row">
+        <span>به‌روزرسانی محتوا</span>
+        <button class="tool-btn" onclick="checkForUpdate(true)">🔄 بررسی به‌روزرسانی</button>
+      </div>
+      <button class="retry-btn" onclick="closeSettings()">بستن</button>
+    </div>
+  </div>
+
+  <div id="toast" class="toast"></div>
+  <div id="printArea"></div>
+
+  <footer>
+    <img src="cover.jpg" alt="لوگو" class="footer-logo">
+    <p>طراح: دکتر مهدی قاسمی | بر اساس راهنمای مبحث ۱۳</p>
+  </footer>
+
+  <script>
+    (function () {
+      var v = null;
+      try { v = localStorage.getItem('m13_data_version'); } catch (e) {}
+      var q = v ? '?v=' + encodeURIComponent(v) : '';
+      document.write('<script src="data.js' + q + '"><\/script>');
+      document.write('<script src="app.js' + q + '"><\/script>');
+    })();
+  </script>
+</body>
+</html>

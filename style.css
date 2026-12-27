@@ -1,0 +1,377 @@
+* { box-sizing: border-box; margin: 0; padding: 0; }
+body {
+  font-family: 'Vazirmatn', Tahoma, sans-serif;
+  background: #f4f6f9;
+  color: #222;
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+}
+.page { display: none; padding: 15px; flex: 1; }
+.page.active { display: block; }
+
+/* استایل هدر و عکس جلد */
+.header {
+  text-align: center;
+  background: linear-gradient(135deg, #1a4b8c, #2e6bb8);
+  color: #fff;
+  padding: 25px;
+  border-radius: 12px;
+  margin-bottom: 20px;
+}
+.header h1 { font-size: 1.6rem; }
+.header h2 { font-size: 1rem; font-weight: 400; margin: 8px 0; }
+.designer { font-size: .95rem; background: #fff3; padding: 6px 12px; border-radius: 8px; display: inline-block; }
+
+.cover-box { display: flex; justify-content: center; margin-bottom: 18px; }
+.cover-img { 
+  width: 160px; 
+  max-width: 100%; 
+  height: auto; 
+  border-radius: 10px; 
+  box-shadow: 0 6px 20px rgba(0,0,0,.35); 
+  border: 3px solid #fff; 
+  transition: transform .25s ease; 
+}
+.cover-img:hover { transform: scale(1.05) rotate(-1deg); }
+
+/* استایل لیست فصل‌ها */
+.chapters h3 { margin-bottom: 12px; color: #1a4b8c; }
+#chapterList { display: grid; gap: 10px; }
+.chapter-card {
+  background: #fff; border-right: 5px solid #2e6bb8;
+  border-radius: 10px; padding: 14px 16px;
+  cursor: pointer; box-shadow: 0 2px 6px #0001;
+  transition: transform .15s;
+}
+.chapter-card:hover { transform: translateX(-4px); }
+.chapter-card h4 { font-size: 1rem; color: #1a4b8c; }
+.chapter-card p { font-size: .85rem; color: #666; margin-top: 4px; }
+
+/* استایل دکمه‌های خانه و بازگشت */
+.topbar { display: flex; gap: 10px; margin-bottom: 15px; position: sticky; top: 0; z-index: 10; }
+.btn-home, .btn-back {
+  padding: 10px 18px; border: none; border-radius: 8px;
+  cursor: pointer; font-family: inherit; font-size: .95rem;
+  font-weight: 600; transition: .15s;
+}
+.btn-home { background: #1a4b8c; color: #fff; }
+.btn-home:hover { background: #143a6e; }
+.btn-back { background: #e0e7f0; color: #1a4b8c; }
+.btn-back:hover { background: #cfdaea; }
+
+/* استایل متن آموزشی */
+.content-box {
+  background: #fff; border-radius: 12px; padding: 20px;
+  box-shadow: 0 2px 8px #0001; line-height: 1.9;
+}
+.content-box h2 { color: #1a4b8c; border-bottom: 2px solid #e0e7f0; padding-bottom: 8px; margin-bottom: 12px; }
+.content-box h3 { color: #2e6bb8; margin: 16px 0 8px; font-size: 1.05rem; }
+.content-box p { margin-bottom: 10px; text-align: justify; }
+.content-box ul { padding-right: 22px; margin-bottom: 12px; }
+.content-box li { margin-bottom: 6px; }
+
+/* دکمه‌های آزمون (سطح ۱ و ۲) */
+.quiz-buttons {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  margin-top: 25px;
+}
+.quiz-btn {
+  width: 100%;
+  padding: 16px;
+  border: none;
+  border-radius: 12px;
+  font-family: inherit;
+  font-size: 1.1rem;
+  font-weight: 700;
+  cursor: pointer;
+  color: white;
+  text-align: center;
+  transition: transform 0.2s, background 0.2s;
+}
+.quiz-btn.level1 { background: #0e7a4b; }
+.quiz-btn.level2 { background: #c0392b; }
+.quiz-btn:hover { transform: scale(1.02); opacity: 0.9; }
+
+/* استایل سوالات و گزینه‌ها */
+.question { background: #fff; border-radius: 10px; padding: 16px; margin-bottom: 14px; box-shadow: 0 2px 6px #0001; }
+.question .q-text { font-weight: 700; margin-bottom: 10px; }
+.option {
+  display: block; padding: 10px 12px; margin-bottom: 6px;
+  border: 1.5px solid #d0d8e2; border-radius: 8px;
+  cursor: pointer; transition: .15s;
+}
+.option:hover { background: #eef3fa; }
+.option.correct { background: #d4f5e2; border-color: #0e7a4b; }
+.option.wrong { background: #fde0e0; border-color: #c0392b; }
+.option.disabled { pointer-events: none; }
+.feedback { font-size: .9rem; margin-top: 8px; font-weight: 600; }
+
+/* استایل نتیجه آزمون */
+.result-box { background: #fff; border-radius: 12px; padding: 20px; text-align: center; }
+.result-box h2 { color: #1a4b8c; margin-bottom: 10px; }
+.score { font-size: 2rem; color: #0e7a4b; font-weight: 800; }
+.retry-btn {
+  margin-top: 15px; padding: 12px 25px;
+  background: #1a4b8c; color: #fff; border: none;
+  border-radius: 8px; font-family: inherit; font-size: 1rem; cursor: pointer;
+}
+
+/* استایل فوتر */
+footer {
+  display: flex; flex-direction: column; align-items: center;
+  justify-content: center; text-align: center;
+  padding: 14px; font-size: .8rem; color: #888;
+  background: #eef1f5; margin-top: auto;
+}
+footer .footer-logo { width: 45px; height: auto; border-radius: 6px; margin-bottom: 6px; opacity: .85; }
+
+/* استایل دکمه و جعبه توضیحات (Hint) */
+.hint-btn {
+  display: inline-block;
+  background: #fef08a;
+  color: #854d0e;
+  padding: 6px 12px;
+  border-radius: 6px;
+  font-size: 0.85rem;
+  font-weight: 600;
+  cursor: pointer;
+  margin-bottom: 10px;
+  border: 1px solid #eab308;
+  transition: background 0.2s;
+}
+.hint-btn:hover { background: #fde047; }
+.hint-box {
+  background: #f8fafc;
+  border-right: 4px solid #3b82f6;
+  padding: 12px;
+  margin-bottom: 15px;
+  border-radius: 4px;
+  font-size: 0.9rem;
+  color: #334155;
+  line-height: 1.7;
+  text-align: justify;
+}
+
+/* دکمه‌های سطح سه، چهار و پنج */
+.quiz-btn.level3 { background: #7d3c98; }
+.quiz-btn.level4 { background: #b9770e; }
+.quiz-btn.level5 { background: #0f766e; }
+
+/* دکمه و جعبه تفسیر سوال (سطح ۳ و ۴) */
+.analysis-btn {
+  display: inline-block;
+  background: #eef3fa;
+  color: #1a4b8c;
+  padding: 6px 12px;
+  border-radius: 6px;
+  font-size: 0.85rem;
+  font-weight: 600;
+  cursor: pointer;
+  margin-top: 10px;
+  border: 1px solid #2e6bb8;
+  transition: background 0.2s;
+}
+.analysis-btn:hover { background: #dce8f7; }
+.analysis-btn.disabled { opacity: 0.45; pointer-events: none; }
+.analysis {
+  background: #f8fafc;
+  border-right: 4px solid #1a4b8c;
+  padding: 12px 14px;
+  margin-top: 10px;
+  border-radius: 6px;
+  font-size: 0.9rem;
+  color: #334155;
+  line-height: 1.8;
+  text-align: justify;
+}
+.analysis h4 { color: #0e7a4b; margin-bottom: 8px; font-size: 0.95rem; }
+.analysis p { margin-bottom: 8px; }
+
+/* آزمون جامع (سطح پنج) */
+.exam-bar {
+  position: sticky;
+  top: 0;
+  z-index: 20;
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 10px 14px;
+  background: #1a4b8c;
+  color: #fff;
+  padding: 10px 14px;
+  border-radius: 10px;
+  margin-bottom: 14px;
+  box-shadow: 0 2px 10px #0002;
+}
+.exam-actions {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  flex-wrap: nowrap;
+}
+.exam-timer { font-weight: 800; font-size: 1.15rem; direction: ltr; unicode-bidi: embed; white-space: nowrap; }
+.exam-timer.low { color: #ffd166; }
+.exam-progress { font-size: 0.9rem; }
+.exam-finish-btn {
+  background: #fff;
+  color: #1a4b8c;
+  border: none;
+  border-radius: 8px;
+  padding: 8px 14px;
+  font-family: inherit;
+  font-size: 0.9rem;
+  font-weight: 700;
+  cursor: pointer;
+}
+.exam-finish-btn:hover { background: #e0e7f0; }
+.option.selected { background: #e7f0fb; border-color: #1a4b8c; font-weight: 700; }
+.q-level {
+  display: inline-block;
+  font-size: 0.75rem;
+  font-weight: 600;
+  background: #eef3fa;
+  color: #1a4b8c;
+  border-radius: 6px;
+  padding: 2px 8px;
+  margin-right: 6px;
+  vertical-align: middle;
+}
+.exam-note { color: #c0392b; font-weight: 700; margin-bottom: 8px; }
+
+/* جست‌وجو و ابزار خانه */
+.home-tools { background:#fff; border-radius:12px; padding:14px; margin-bottom:18px; box-shadow:0 2px 8px #0001; }
+.search-box input { width:100%; padding:12px 14px; border:1.5px solid #d0d8e2; border-radius:10px; font-family:inherit; font-size:1rem; background:#f8fafc; color:#222; }
+.search-box input:focus { outline:none; border-color:#2e6bb8; }
+.tool-buttons { display:flex; gap:10px; margin-top:10px; flex-wrap:wrap; }
+.tool-btn { flex:1 1 auto; padding:10px 14px; border:none; border-radius:8px; background:#e0e7f0; color:#1a4b8c; font-family:inherit; font-size:.9rem; font-weight:700; cursor:pointer; }
+.tool-btn:hover { background:#cfdaea; }
+.search-count { font-size:.85rem; color:#666; margin:12px 4px 6px; }
+.search-item { background:#f8fafc; border:1px solid #e2e8f0; border-radius:8px; padding:10px 12px; margin-top:8px; cursor:pointer; }
+.search-item:hover { background:#eef3fa; }
+.search-item h4 { font-size:.95rem; color:#1a4b8c; margin-bottom:4px; }
+.search-item p { font-size:.88rem; color:#334155; line-height:1.8; }
+.search-item mark { background:#fde68a; color:#222; padding:0 2px; border-radius:3px; }
+.empty-note { color:#666; font-size:.9rem; padding:10px 4px; }
+.page-title { color:#1a4b8c; margin-bottom:15px; }
+.page-sub { margin-bottom:15px; color:#666; }
+.topbar .btn-settings { margin-right:auto; padding:10px 14px; border:none; border-radius:8px; background:#e0e7f0; color:#1a4b8c; cursor:pointer; font-family:inherit; font-size:.95rem; font-weight:600; }
+.topbar .btn-settings:hover { background:#cfdaea; }
+
+/* نشان‌کردن سؤال و دکمه‌های فصل */
+.mark-btn { display:inline-block; margin-top:10px; font-size:.8rem; color:#b9770e; background:#fef3c7; border:1px solid #f0c36d; border-radius:6px; padding:3px 10px; cursor:pointer; user-select:none; }
+.mark-btn.on { background:#fde68a; font-weight:700; }
+.review-btn { margin-top:12px; width:100%; padding:14px; border:1.5px dashed #2e6bb8; border-radius:12px; background:#eef3fa; color:#1a4b8c; font-family:inherit; font-size:1rem; font-weight:700; cursor:pointer; }
+.chapter-progress { margin-top:12px; font-size:.88rem; color:#0e7a4b; font-weight:600; }
+.quiz-btn.resume { background:#334155 !important; }
+.feedback.ok { color:#0e7a4b; }
+.feedback.bad { color:#c0392b; }
+.retry-btn.print-btn { background:#475569; margin-left:8px; }
+
+/* مرور غلط‌ها و نشان‌شده‌ها */
+.review-sec { margin:16px 0 10px; color:#1a4b8c; font-size:1rem; }
+.review-item { background:#fff; border-radius:10px; padding:14px; margin-bottom:12px; box-shadow:0 2px 6px #0001; }
+.review-head { display:flex; align-items:center; gap:8px; margin-bottom:8px; }
+.review-item .q-text { font-weight:700; margin-bottom:10px; }
+.tag { font-size:.75rem; font-weight:700; border-radius:6px; padding:2px 8px; }
+.tag-wrong { background:#fde0e0; color:#c0392b; }
+.tag-mark { background:#fef3c7; color:#b9770e; }
+.mini-btn { margin-right:auto; font-family:inherit; font-size:.78rem; border:1px solid #d0d8e2; background:#f8fafc; color:#555; border-radius:6px; padding:4px 10px; cursor:pointer; }
+
+/* گزارش پیشرفت */
+.report-cards { display:grid; grid-template-columns:repeat(auto-fit,minmax(150px,1fr)); gap:10px; margin-bottom:14px; }
+.stat-card { background:#fff; border-radius:10px; padding:14px; text-align:center; box-shadow:0 2px 6px #0001; }
+.stat-card h4 { font-size:.9rem; color:#1a4b8c; margin-bottom:6px; }
+.stat-big { font-size:1.6rem; font-weight:800; color:#0e7a4b; }
+.stat-card p { font-size:.78rem; color:#666; margin-top:4px; }
+.report-box { background:#fff; border-radius:10px; padding:14px; margin-bottom:14px; box-shadow:0 2px 6px #0001; }
+.report-box h3 { font-size:.95rem; color:#1a4b8c; margin-bottom:10px; }
+.day-row { display:flex; align-items:center; gap:8px; margin-bottom:8px; font-size:.82rem; }
+.day-name { width:110px; color:#334155; }
+.day-bar-wrap { flex:1; background:#eef1f5; border-radius:6px; height:14px; overflow:hidden; }
+.day-bar { height:100%; background:#2e6bb8; border-radius:6px; }
+.day-val { width:95px; text-align:left; color:#666; font-size:.75rem; }
+.result-row { display:flex; justify-content:space-between; gap:8px; padding:8px 0; border-bottom:1px solid #eef1f5; font-size:.82rem; }
+.result-row:last-child { border-bottom:none; }
+.result-row .rr-title { color:#334155; }
+.result-row .rr-score { font-weight:700; color:#0e7a4b; white-space:nowrap; }
+.chapter-review-row { display:flex; justify-content:space-between; align-items:center; gap:8px; padding:8px 0; border-bottom:1px solid #eef1f5; font-size:.85rem; }
+.chapter-review-row:last-child { border-bottom:none; }
+.chapter-review-row .mini-btn { margin-right:0; }
+
+/* تنظیمات */
+.modal { position:fixed; inset:0; background:#0007; display:none; align-items:center; justify-content:center; padding:15px; z-index:100; }
+.modal.open { display:flex; }
+.modal-box { background:#fff; color:#222; border-radius:14px; padding:18px; width:100%; max-width:430px; max-height:90vh; overflow:auto; }
+.modal-box h3 { color:#1a4b8c; margin-bottom:12px; }
+.setting-row { display:flex; align-items:center; justify-content:space-between; gap:10px; padding:10px 0; border-bottom:1px solid #eef1f5; flex-wrap:wrap; }
+.setting-row:last-of-type { border-bottom:none; }
+.setting-row > span:first-child { font-size:.9rem; color:#334155; }
+.setting-row .tool-btn { flex:0 1 auto; }
+.font-btns { display:flex; gap:6px; flex-wrap:wrap; }
+.font-btn { padding:6px 10px; border:1px solid #d0d8e2; background:#f8fafc; color:#334155; border-radius:6px; font-family:inherit; font-size:.8rem; cursor:pointer; }
+.font-btn.active { background:#1a4b8c; color:#fff; border-color:#1a4b8c; font-weight:700; }
+.modal-box .retry-btn { display:block; width:100%; margin-top:14px; }
+
+/* پیام کوتاه */
+.toast { position:fixed; bottom:18px; left:50%; transform:translateX(-50%) translateY(20px); background:#1a4b8c; color:#fff; padding:10px 18px; border-radius:10px; font-size:.88rem; opacity:0; pointer-events:none; transition:.25s; z-index:200; max-width:90vw; text-align:center; }
+.toast.show { opacity:1; transform:translateX(-50%); }
+
+/* حالت تیره */
+body.dark { background:#0f172a; color:#e2e8f0; }
+body.dark .header { background:linear-gradient(135deg,#0b2545,#123c6e); }
+body.dark .home-tools, body.dark .chapter-card, body.dark .content-box, body.dark .question, body.dark .result-box, body.dark .review-item, body.dark .stat-card, body.dark .report-box, body.dark .modal-box { background:#1e293b; color:#e2e8f0; box-shadow:0 2px 8px #0006; }
+body.dark h2, body.dark h3, body.dark .content-box h2, body.dark .content-box h3, body.dark .page-title, body.dark .review-sec, body.dark .stat-card h4, body.dark .report-box h3, body.dark .modal-box h3, body.dark .search-item h4, body.dark .chapter-card h4 { color:#93c5fd !important; }
+body.dark .chapter-card p, body.dark .page-sub, body.dark .search-count, body.dark .empty-note, body.dark .result-row, body.dark .stat-card p, body.dark .day-val, body.dark .search-item p, body.dark .content-box p, body.dark .content-box li { color:#cbd5e1; }
+body.dark .content-box h2 { border-bottom-color:#334155; }
+body.dark .search-box input { background:#0f172a; border-color:#334155; color:#e2e8f0; }
+body.dark .search-item { background:#0f172a; border-color:#334155; }
+body.dark .search-item:hover { background:#273449; }
+body.dark .search-item mark { background:#a16207; color:#fff; }
+body.dark .option { border-color:#334155; }
+body.dark .option:hover { background:#273449; }
+body.dark .option.selected { background:#1e3a5f; border-color:#60a5fa; }
+body.dark .option.correct { background:#14532d; border-color:#22c55e; color:#dcfce7; }
+body.dark .option.wrong { background:#7f1d1d; border-color:#ef4444; color:#fee2e2; }
+body.dark .hint-box, body.dark .analysis { background:#0f172a; color:#cbd5e1; }
+body.dark .analysis h4 { color:#86efac; }
+body.dark .hint-btn { background:#713f12; color:#fde68a; border-color:#a16207; }
+body.dark .analysis-btn { background:#1e293b; color:#93c5fd; border-color:#3b82f6; }
+body.dark .btn-back, body.dark .tool-btn, body.dark .topbar .btn-settings { background:#334155; color:#e2e8f0; }
+body.dark .tool-btn:hover { background:#475569; }
+body.dark .review-btn { background:#1e293b; color:#93c5fd; }
+body.dark .mini-btn, body.dark .font-btn { background:#0f172a; border-color:#334155; color:#cbd5e1; }
+body.dark .font-btn.active { background:#3b82f6; color:#fff; border-color:#3b82f6; }
+body.dark .mark-btn { background:#3b2f12; color:#fde68a; border-color:#a16207; }
+body.dark .mark-btn.on { background:#713f12; }
+body.dark .tag-wrong { background:#7f1d1d; color:#fecaca; }
+body.dark .tag-mark { background:#713f12; color:#fde68a; }
+body.dark .day-bar-wrap { background:#334155; }
+body.dark .result-row, body.dark .chapter-review-row, body.dark .setting-row { border-bottom-color:#334155; }
+body.dark .setting-row > span:first-child, body.dark .rr-title, body.dark .day-name { color:#cbd5e1; }
+body.dark .chapter-progress, body.dark .stat-big, body.dark .rr-score { color:#86efac; }
+body.dark .feedback.ok { color:#86efac; }
+body.dark .feedback.bad { color:#fca5a5; }
+body.dark footer { background:#1e293b; color:#94a3b8; }
+body.dark .retry-btn { background:#3b82f6; }
+body.dark .retry-btn.print-btn { background:#475569; }
+
+/* پرینت و خروجی PDF */
+#printArea { display:none; }
+@page { margin: 12mm; }
+@media print {
+  body.printing { background:#fff !important; color:#000 !important; display:block !important; }
+  body.printing > *:not(#printArea) { display:none !important; }
+  body.printing #printArea { display:block !important; padding:0; }
+  #printArea h1 { font-size:18px; margin-bottom:6px; }
+  #printArea .print-meta p { font-size:12px; margin-bottom:3px; }
+  #printArea .print-score { font-size:14px; font-weight:700; margin:8px 0 12px; }
+  #printArea .print-q { border-top:1px solid #999; padding:8px 0; page-break-inside:avoid; }
+  #printArea .print-q .pq-text { font-weight:700; font-size:12px; margin-bottom:4px; }
+  #printArea .print-q p { font-size:11px; margin-bottom:2px; }
+  #printArea .pq-ok { color:#0e7a4b; }
+  #printArea .pq-bad { color:#c0392b; }
+}
